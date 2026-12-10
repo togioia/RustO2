@@ -87,6 +87,7 @@ documented in [docs/SYNAPSE.md](docs/SYNAPSE.md).
 - [x] Helm chart with probes, HPA, PDB, NetworkPolicy and ServiceMonitor
 - [x] cargo-audit/cargo-deny, SBOM, cosign signing and SLSA provenance
 - [x] Unit tests, property tests, cargo-fuzz, end-to-end smoke script and CI
+- [x] Native benchmark harness with CPU pinning, open-loop latency and charts
 
 ## Architecture
 
@@ -537,79 +538,120 @@ failures live in `deploy/prometheus/alerts.yml`.
 
 ### Benchmark setup
 
-Measured on 11 November 2026 on a WSL2 Ubuntu 22.04 host with 8 vCPUs and 16 GB
-of RAM. The gateway and identity server were the exact static musl binaries that
-ship in the distroless images, executed without container overhead so Docker
-network plumbing would not hide the proxy cost. The backend was
-`go-httpbin 2.26.0`; the load generator was `oha 1.16.0` with 128 keep-alive
-connections for 15 seconds after a 3-second warm-up.
+Measured on 11 November 2026 against the v0.3.0 tree on a WSL2 Ubuntu 22.04
+host with 8 vCPUs and 16 GB of RAM. The gateway and identity server are the
+static musl binaries that ship in the distroless images, executed natively. The
+backend is `go-httpbin 2.26.0` and the load generator is `oha 1.16.0` over
+HTTP/1.1 keep-alive.
 
-Every request carried a pre-issued Ed25519 JWT; signature, issuer, audience,
-expiry and scope were validated on the gateway, with the JWKS cached in memory.
-Rate limiting was disabled for the throughput rows so the proxy path is measured,
-then enabled for the throttling row. The default Compose stack uses Redis for
-distributed quotas; the benchmark overlay pins the in-memory backend so the table
-isolates the proxy rather than Redis network overhead.
+The three processes are CPU-pinned: backend on 2 vCPUs, gateway on 4, load
+generator on 2. Every number is the median of 3 repetitions, never the best
+run. Throughput is measured closed-loop; added latency is measured open-loop
+with `--latency-correction`, so queueing is visible instead of hidden. Rate
+limiting is disabled for throughput runs.
 
-| Scenario | Throughput | p50 | p99 | RSS under load |
+![Throughput vs concurrency](docs/assets/bench/throughput-vs-concurrency.svg)
+
+| 64 connections | Req/s | p50 | p99 | p99.9 |
 |---|---:|---:|---:|---:|
-| Direct httpbin (no gateway) | 30,965 req/s | 1.24 ms | 31.17 ms | 19.3 MiB |
-| RustO2, 64 connections, JWT | 12,086 req/s | 4.59 ms | 15.39 ms | 18.0 MiB |
-| RustO2, 128 connections, JWT | **12,885 req/s** | 8.62 ms | 29.08 ms | **18.0 MiB** |
-| RustO2, GitHub Actions + Docker, 128 connections | 8,095 req/s | 15.14 ms | 32.97 ms | 12.0 MiB |
-| RustO2, rate limit 100 rps/client | 1,160 allowed / 264,885 rejected (`429`) in 8 s | 1.63 ms | 6.26 ms | — |
+| Direct httpbin (no gateway, 2 vCPU) | 18 364 | 2.98 ms | 10.7 ms | 14.4 ms |
+| Gateway internals (`/healthz`, no upstream) | **54 091** | 1.09 ms | 4.46 ms | 8.59 ms |
+| Streaming proxy, no JWT | 13 129 | 4.34 ms | 13.4 ms | 18.7 ms |
+| Streaming proxy + Ed25519 JWT | 9 577 | 6.39 ms | 14.9 ms | 23.3 ms |
 
-The last row is the point of the throttle: while the limiter admitted about
-1,160 requests, it rejected 264,885 with an immediate `429` (33k rejections/s)
-and the backend never saw them. The p99 of that run is dominated by the fast
-`429` responses, not by backend latency.
+The gateway's own endpoint reaches 54 000 req/s, so the middleware stack is not
+the limit: the proxy hop itself — two TCP legs, streaming in both directions,
+the reqwest connection pool — is what costs CPU. The backend alone tops out at
+~18 400 req/s on 2 pinned vCPUs, but the proxy rows plateau below that because
+the gateway saturates first: 13 100 req/s without JWT and 9 577 with JWT on
+4 vCPUs. That is ~2 400 req/s per vCPU with full authentication, and a
+saturation point around 10 000 req/s.
 
-### Memory and image size
+### Added latency at a fixed rate
 
-| Process | Idle RSS | RSS after 15 s at 12.9k req/s |
+![Added latency at a fixed arrival rate](docs/assets/bench/latency-vs-load.svg)
+
+| Target | System | Achieved | p50 | p99 |
+|---:|---|---:|---:|---:|
+| 2 000 req/s | direct | 2 000 | 0.56 ms | 0.87 ms |
+| 2 000 req/s | + JWT | 1 999 | 0.86 ms | 1.50 ms |
+| 5 000 req/s | direct | 4 999 | 0.52 ms | 1.10 ms |
+| 5 000 req/s | + JWT | 4 999 | 0.94 ms | 2.43 ms |
+| 10 000 req/s | + JWT | 9 763 | 352 ms | 504 ms |
+
+At 5 000 req/s the full authentication path — signature, issuer, audience,
+expiry and scope, with the JWKS cached — costs **+0.42 ms at p50 and +1.33 ms
+at p99**. The last row is the saturation knee: the gateway is past capacity on
+4 vCPUs and the queue explodes, while 9 763 req/s still complete.
+
+### What each policy costs
+
+![Policy cost at a fixed rate](docs/assets/bench/feature-cost.svg)
+
+| Added on top of | p50 | p99 |
 |---|---:|---:|
-| `rusto2-gw` | 5.3 MiB | 17.9 MiB |
-| `rusto2-is` | 4.1 MiB | 4.2 MiB |
+| JWT validation (vs direct) | +0.42 ms | +1.33 ms |
+| In-memory token bucket (vs JWT) | +0.08 ms | +2.7 ms |
+| Redis token bucket (vs in-memory) | +1.24 ms | +1.9 ms |
+| APIM `api.yaml` through the mediation engine | ~-5% req/s, +0.5 ms | — |
+| Synapse `<api>` in/out sequence | ~-10% req/s, +0.6 ms | — |
 
-Container images, both based on distroless static Debian and statically linked
-against musl:
+The in-memory quota is effectively free. Redis is the cost of sharing quotas
+across gateway replicas, and the 1.2 ms delta here includes Docker Desktop's
+port proxy. Mediated routes pay 5-10% of throughput to buffer the body and run
+`property`, `filter`, `switch`, `enrich` and `payloadFactory`; native routes
+keep streaming.
 
-| Image | Size |
-|---|---:|
-| `rusto2-gw:dev` | **8.75 MB** |
-| `rusto2-is:dev` | **6.32 MB** |
+### Footprint
 
-RustO2 uses the mimalloc global allocator with immediate purging
-(`MIMALLOC_PURGE_DELAY=0`) to avoid retaining freed arenas. There is no JVM heap,
-no GC and no warm-up phase: the process goes from zero to steady state without a
-stop-the-world pause.
+![Start time, memory and image size](docs/assets/bench/footprint.svg)
 
-These are orders of magnitude, not a vendor benchmark: the load generator and
-the services shared the same 8 vCPUs, and WSL2 scheduling noise is visible in the
-baseline p99. Repeated 15-second runs of the same build ranged from roughly
-8.9k to 12.9k req/s, so treat the absolute RPS as indicative rather than a
-laboratory measurement. The interesting result is that the gateway adds a
-constant, small memory cost and no GC pauses, so latency stays bounded under
-concurrency. The 64-connection run shows the latency profile without queueing:
-p50 4.6 ms, p99 15.4 ms.
+| | Cold start | Idle RSS | Image |
+|---|---:|---:|---:|
+| `rusto2-gw` (with WSO2 artifacts) | **7 ms** | **7.9 MiB** | **10.7 MB** |
+| `rusto2-is` | **7 ms** | **4.3 MiB** | **6.3 MB** |
+| WSO2 APIM 4.5.0 (reference) | 79 s | 1 418 MiB | 1 237 MB |
+
+The WSO2 row is a footprint reference, not a feature comparison: APIM ships the
+publisher, developer portal, key manager and a full mediation runtime. It is
+there to make the trade-off explicit, roughly 11 000x faster to start, 180x
+smaller in memory and 116x smaller as an image.
+
+There is no JVM heap, no GC and no warm-up phase, so latency stays bounded
+under concurrency instead of showing collection pauses. On the native streaming
+route an 8 MiB request body costs +0.04 ms p50 and +0.1 MiB of RSS compared
+with 1 KiB — the body is never buffered.
+
+### Soak and allocator tuning
+
+A 300-second run at 5 000 req/s exposes a trade-off that short benchmarks miss.
+With the compose default `MIMALLOC_PURGE_DELAY=0`, RSS stays at 13-20 MiB but
+p99 rose to 537 ms; with `MIMALLOC_PURGE_DELAY=10000`, p99 was 11 ms and RSS
+stayed at 15-23 MiB. If you run RustO2 at sustained load, start with a nonzero
+purge delay and watch both metrics. See
+[docs/BENCHMARKS.md](docs/BENCHMARKS.md#soak-and-the-allocator-trade-off).
 
 Reproduce:
 
 ```bash
-docker compose -f docker-compose.yml -f docker-compose.bench.yml up -d --build
-bash scripts/bench.sh
+bash bench/setup.sh --build
+bash bench/run_coldstart.sh
+bash bench/run_e2e.sh
+bash bench/run_soak.sh
+python3 bench/report.py
+python3 bench/charts.py
 ```
 
-Raw summaries and environment details: [docs/BENCHMARKS.md](docs/BENCHMARKS.md).
-The `Benchmark` GitHub Actions workflow runs the same containerized benchmark on
-every release tag and uploads the raw report as an artifact.
+The harness runs the services natively with `taskset`; no Compose stack needed.
+Raw runs, methodology, the allocator A/B, the WSO2 reference and the caveats
+live in [docs/BENCHMARKS.md](docs/BENCHMARKS.md). The `Benchmark` GitHub Actions
+workflow still runs the containerized path on every release tag and uploads the
+raw report as an artifact.
 
-The benchmark overlay disables rate limiting so the proxy + JWT path can be
-measured at full speed. Running through Docker's port forwarding in the
-v0.2.0 GitHub Actions benchmark measured 8,095 req/s (p99 32.97 ms) versus
-12,885 req/s for the same static binaries directly; the table reports both so
-it is clear what is RustO2 and what is container networking. To measure the
-limiter, run against the default stack; `/public` is capped at 10 rps per IP.
+These are orders of magnitude, not a vendor benchmark: the load generator and
+the services share one WSL2 host, and the host also runs unrelated containers.
+The absolute RPS is indicative; the paired comparisons that share a run are the
+stable part.
 
 ## Kubernetes
 
@@ -680,6 +722,7 @@ examples/wso2/     APIM api.yaml, Synapse <api>/sequences and CAR build script
 docker/            multi-stage distroless Dockerfiles
 fuzz/              cargo-fuzz targets (excluded from the normal workspace)
 scripts/           demo, smoke, benchmark and oha installer
+bench/             native benchmark harness, pinned lab, report and charts
 rusto2.yaml        gateway routes and policies
 rusto2-is.yaml     clients, issuer, key location
 ```

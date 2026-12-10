@@ -1,0 +1,68 @@
+server:
+  listen: 127.0.0.1:28080
+  trust_proxy: false
+  request_timeout_secs: 30
+  connect_timeout_secs: 5
+  pool_idle_timeout_secs: 90
+  pool_max_idle_per_host: 256
+
+identity:
+  issuer: http://localhost:29000
+  audience: rusto2
+  jwks_url: http://localhost:29000/.well-known/jwks.json
+  refresh_secs: 300
+  leeway_secs: 15
+  introspection_url: http://localhost:29000/oauth2/introspect
+  introspection_client_id: gateway-client
+  introspection_client_secret: ${RUSTO2_GATEWAY_SECRET:-gateway-secret}
+  revocation_cache_secs: 5
+  revocation_fail_open: true
+
+rate_limiting:
+  backend: memory
+  redis_url: redis://127.0.0.1:26379/0
+  key_prefix: "rusto2:ratelimit:"
+  fail_open: true
+
+routes:
+  - name: httpbin
+    prefix: /api
+    upstream: http://127.0.0.1:28081
+    strip_prefix: true
+    methods: [GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS]
+    auth:
+      mode: jwt
+      scopes: [read]
+    rate_limit:
+      rps: 100
+      burst: 200
+      key: client
+    circuit_breaker:
+      failure_threshold: 5
+      recovery_secs: 10
+
+  - name: public
+    prefix: /public
+    upstream: http://127.0.0.1:28081
+    strip_prefix: true
+    methods: [GET]
+    auth:
+      mode: none
+    rate_limit:
+      rps: 10
+      burst: 10
+      key: ip
+
+  - name: admin
+    prefix: /admin
+    upstream: http://127.0.0.1:28081
+    strip_prefix: true
+    methods: [GET]
+    auth:
+      mode: jwt
+      scopes: [write]
+      revocation_check: true
+    rate_limit:
+      rps: 30
+      burst: 60
+      key: client

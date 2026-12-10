@@ -1,0 +1,13 @@
+phase=soak
+scenario=gateway-jwt-soak
+url=http://127.0.0.1:28080/api/get
+conns=128
+rate=5000
+duration=300s
+rep=1
+cpu_ticks_delta=0
+clk_tck=100
+gw_rss_kib=18264
+gw_hwm_kib=23436
+purge_delay=10000
+timestamp=2026-11-11T22:01:26Z

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430" role="img" aria-label="Footprint: start time, idle memory, image size">
+<rect x="0" y="0" width="920" height="430" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="78" y="27" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#24292f">Footprint: start time, idle memory, image size</text>
+<text x="78" y="45" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#57606a">Log scale. RustO2 measured natively; WSO2 APIM 4.5.0 from its container (first HTTP response).</text>
+<line x1="78.0" y1="368.0" x2="800.0" y2="368.0" stroke="#d8dee4" stroke-width="1"/>
+<text x="68.0" y="372.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#57606a" text-anchor="end">1</text>
+<line x1="78.0" y1="303.6" x2="800.0" y2="303.6" stroke="#d8dee4" stroke-width="1"/>
+<text x="68.0" y="307.6" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#57606a" text-anchor="end">10</text>
+<line x1="78.0" y1="239.2" x2="800.0" y2="239.2" stroke="#d8dee4" stroke-width="1"/>
+<text x="68.0" y="243.2" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#57606a" text-anchor="end">100</text>
+<line x1="78.0" y1="174.8" x2="800.0" y2="174.8" stroke="#d8dee4" stroke-width="1"/>
+<text x="68.0" y="178.8" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#57606a" text-anchor="end">1,000</text>
+<line x1="78.0" y1="110.4" x2="800.0" y2="110.4" stroke="#d8dee4" stroke-width="1"/>
+<text x="68.0" y="114.4" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#57606a" text-anchor="end">10,000</text>
+<line x1="78.0" y1="46.0" x2="800.0" y2="46.0" stroke="#d8dee4" stroke-width="1"/>
+<text x="68.0" y="50.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#57606a" text-anchor="end">100,000</text>
+<rect x="142.3" y="313.6" width="36.0" height="54.4" rx="2" fill="#1a7f37" opacity="1.0"/>
+<text x="160.3" y="307.6" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#24292f" text-anchor="middle">7</text>
+<rect x="180.3" y="310.1" width="36.0" height="57.9" rx="2" fill="#0969da" opacity="1.0"/>
+<text x="198.3" y="304.1" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#24292f" text-anchor="middle">8</text>
+<rect x="218.3" y="301.7" width="36.0" height="66.3" rx="2" fill="#8250df" opacity="1.0"/>
+<text x="236.3" y="295.7" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#24292f" text-anchor="middle">11</text>
+<text x="198.3" y="386.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#24292f" text-anchor="middle">RustO2 gw</text>
+<rect x="383.0" y="313.6" width="36.0" height="54.4" rx="2" fill="#1a7f37" opacity="1.0"/>
+<text x="401.0" y="307.6" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#24292f" text-anchor="middle">7</text>
+<rect x="421.0" y="327.0" width="36.0" height="41.0" rx="2" fill="#0969da" opacity="1.0"/>
+<text x="439.0" y="321.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#24292f" text-anchor="middle">4</text>
+<rect x="459.0" y="316.4" width="36.0" height="51.6" rx="2" fill="#8250df" opacity="1.0"/>
+<text x="477.0" y="310.4" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#24292f" text-anchor="middle">6</text>
+<text x="439.0" y="386.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#24292f" text-anchor="middle">RustO2 is</text>
+<rect x="623.7" y="52.5" width="36.0" height="315.5" rx="2" fill="#1a7f37" opacity="1.0"/>
+<text x="641.7" y="46.5" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#24292f" text-anchor="middle">79,368</text>
+<rect x="661.7" y="164.4" width="36.0" height="203.6" rx="2" fill="#0969da" opacity="1.0"/>
+<text x="679.7" y="158.4" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#24292f" text-anchor="middle">1,452</text>
+<rect x="699.7" y="168.8" width="36.0" height="199.2" rx="2" fill="#8250df" opacity="1.0"/>
+<text x="717.7" y="162.8" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#24292f" text-anchor="middle">1,238</text>
+<text x="679.7" y="386.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#24292f" text-anchor="middle">WSO2 APIM 4.5</text>
+<line x1="816.0" y1="50.0" x2="838.0" y2="50.0" stroke="#1a7f37" stroke-width="3"/>
+<text x="844.0" y="54.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#24292f" text-anchor="start">cold start (ms)</text>
+<line x1="816.0" y1="68.0" x2="838.0" y2="68.0" stroke="#0969da" stroke-width="3"/>
+<text x="844.0" y="72.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#24292f" text-anchor="start">idle RSS (MiB)</text>
+<line x1="816.0" y1="86.0" x2="838.0" y2="86.0" stroke="#8250df" stroke-width="3"/>
+<text x="844.0" y="90.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#24292f" text-anchor="start">image (MB)</text>
+</svg>

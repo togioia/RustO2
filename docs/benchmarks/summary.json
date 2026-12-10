@@ -1,0 +1,3631 @@
+[
+  {
+    "phase": "body",
+    "scenario": "direct-1k",
+    "conns": 16,
+    "rate": "none",
+    "requests": 183818,
+    "rps": 18376.276925439182,
+    "p50": 0.744,
+    "p95": 1.958,
+    "p99": 2.72,
+    "p999": 4.648328,
+    "max": 20.851,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.6953125,
+    "gw_hwm_mib": 7.6953125,
+    "extra": "bytes=1024",
+    "status": {
+      "200": 183802
+    },
+    "errors": {
+      "aborted due to deadline": 16
+    }
+  },
+  {
+    "phase": "body",
+    "scenario": "direct-1k",
+    "conns": 16,
+    "rate": "none",
+    "requests": 179436,
+    "rps": 17936.0930634814,
+    "p50": 0.776,
+    "p95": 1.962,
+    "p99": 2.728,
+    "p999": 4.558928,
+    "max": 8.773,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.6953125,
+    "gw_hwm_mib": 7.6953125,
+    "extra": "bytes=1024",
+    "status": {
+      "200": 179420
+    },
+    "errors": {
+      "aborted due to deadline": 16
+    }
+  },
+  {
+    "phase": "body",
+    "scenario": "direct-1k",
+    "conns": 16,
+    "rate": "none",
+    "requests": 181427,
+    "rps": 18136.845545960943,
+    "p50": 0.77,
+    "p95": 1.93,
+    "p99": 2.665,
+    "p999": 4.157825000000001,
+    "max": 12.694,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.6953125,
+    "gw_hwm_mib": 7.6953125,
+    "extra": "bytes=1024",
+    "status": {
+      "200": 181411
+    },
+    "errors": {
+      "aborted due to deadline": 16
+    }
+  },
+  {
+    "phase": "body",
+    "scenario": "direct-1m",
+    "conns": 16,
+    "rate": "none",
+    "requests": 173070,
+    "rps": 17303.839922572202,
+    "p50": 0.793,
+    "p95": 2.031,
+    "p99": 2.905,
+    "p999": 5.962934,
+    "max": 27.115,
+    "cpu_us_req": null,
+    "gw_rss_mib": 11.19921875,
+    "gw_hwm_mib": 11.40625,
+    "extra": "bytes=1048576",
+    "status": {
+      "200": 173054
+    },
+    "errors": {
+      "aborted due to deadline": 16
+    }
+  },
+  {
+    "phase": "body",
+    "scenario": "direct-1m",
+    "conns": 16,
+    "rate": "none",
+    "requests": 183964,
+    "rps": 18391.721668332473,
+    "p50": 0.756,
+    "p95": 1.91,
+    "p99": 2.655,
+    "p999": 4.805427,
+    "max": 7.878,
+    "cpu_us_req": null,
+    "gw_rss_mib": 11.19921875,
+    "gw_hwm_mib": 11.40625,
+    "extra": "bytes=1048576",
+    "status": {
+      "200": 183949
+    },
+    "errors": {
+      "aborted due to deadline": 15
+    }
+  },
+  {
+    "phase": "body",
+    "scenario": "direct-1m",
+    "conns": 16,
+    "rate": "none",
+    "requests": 173977,
+    "rps": 17392.024751009816,
+    "p50": 0.788,
+    "p95": 2.033,
+    "p99": 2.933,
+    "p999": 6.023134000000001,
+    "max": 27.625,
+    "cpu_us_req": null,
+    "gw_rss_mib": 11.19921875,
+    "gw_hwm_mib": 11.40625,
+    "extra": "bytes=1048576",
+    "status": {
+      "200": 173961
+    },
+    "errors": {
+      "aborted due to deadline": 16
+    }
+  },
+  {
+    "phase": "body",
+    "scenario": "direct-64k",
+    "conns": 16,
+    "rate": "none",
+    "requests": 178020,
+    "rps": 17796.16316813409,
+    "p50": 0.778,
+    "p95": 1.979,
+    "p99": 2.797,
+    "p999": 4.980728999999999,
+    "max": 17.836,
+    "cpu_us_req": null,
+    "gw_rss_mib": 11.2734375,
+    "gw_hwm_mib": 11.2734375,
+    "extra": "bytes=65536",
+    "status": {
+      "200": 178004
+    },
+    "errors": {
+      "aborted due to deadline": 16
+    }
+  },
+  {
+    "phase": "body",
+    "scenario": "direct-64k",
+    "conns": 16,
+    "rate": "none",
+    "requests": 181765,
+    "rps": 18171.42457937787,
+    "p50": 0.767,
+    "p95": 1.933,
+    "p99": 2.709,
+    "p999": 4.476226,
+    "max": 7.174,
+    "cpu_us_req": null,
+    "gw_rss_mib": 11.2734375,
+    "gw_hwm_mib": 11.2734375,
+    "extra": "bytes=65536",
+    "status": {
+      "200": 181750
+    },
+    "errors": {
+      "aborted due to deadline": 15
+    }
+  },
+  {
+    "phase": "body",
+    "scenario": "direct-64k",
+    "conns": 16,
+    "rate": "none",
+    "requests": 178230,
+    "rps": 17818.5898794044,
+    "p50": 0.781,
+    "p95": 1.974,
+    "p99": 2.743,
+    "p999": 4.707527000000001,
+    "max": 8.839,
+    "cpu_us_req": null,
+    "gw_rss_mib": 11.2734375,
+    "gw_hwm_mib": 11.2734375,
+    "extra": "bytes=65536",
+    "status": {
+      "200": 178215
+    },
+    "errors": {
+      "aborted due to deadline": 15
+    }
+  },
+  {
+    "phase": "body",
+    "scenario": "direct-8m",
+    "conns": 16,
+    "rate": "none",
+    "requests": 182476,
+    "rps": 18241.962863163437,
+    "p50": 0.765,
+    "p95": 1.921,
+    "p99": 2.681,
+    "p999": 4.260052,
+    "max": 7.647,
+    "cpu_us_req": null,
+    "gw_rss_mib": 11.2734375,
+    "gw_hwm_mib": 11.40625,
+    "extra": "bytes=8388608",
+    "status": {
+      "200": 182460
+    },
+    "errors": {
+      "aborted due to deadline": 16
+    }
+  },
+  {
+    "phase": "body",
+    "scenario": "direct-8m",
+    "conns": 16,
+    "rate": "none",
+    "requests": 160964,
+    "rps": 16090.909131731523,
+    "p50": 0.838,
+    "p95": 2.234,
+    "p99": 3.267,
+    "p999": 7.3956610000000005,
+    "max": 27.322,
+    "cpu_us_req": null,
+    "gw_rss_mib": 11.2734375,
+    "gw_hwm_mib": 11.40625,
+    "extra": "bytes=8388608",
+    "status": {
+      "200": 160948
+    },
+    "errors": {
+      "aborted due to deadline": 16
+    }
+  },
+  {
+    "phase": "body",
+    "scenario": "direct-8m",
+    "conns": 16,
+    "rate": "none",
+    "requests": 135943,
+    "rps": 13591.027537439406,
+    "p50": 0.976,
+    "p95": 2.692,
+    "p99": 4.175,
+    "p999": 7.913958,
+    "max": 42.359,
+    "cpu_us_req": null,
+    "gw_rss_mib": 11.2734375,
+    "gw_hwm_mib": 11.40625,
+    "extra": "bytes=8388608",
+    "status": {
+      "200": 135927
+    },
+    "errors": {
+      "aborted due to deadline": 16
+    }
+  },
+  {
+    "phase": "body",
+    "scenario": "gateway-1k",
+    "conns": 16,
+    "rate": "none",
+    "requests": 89129,
+    "rps": 8910.515994118929,
+    "p50": 1.585,
+    "p95": 3.307,
+    "p99": 5.471,
+    "p999": 9.415656,
+    "max": 14.586,
+    "cpu_us_req": 405.1431071817254,
+    "gw_rss_mib": 11.0,
+    "gw_hwm_mib": 11.0,
+    "extra": "bytes=1024",
+    "status": {
+      "200": 89113
+    },
+    "errors": {
+      "aborted due to deadline": 16
+    }
+  },
+  {
+    "phase": "body",
+    "scenario": "gateway-1k",
+    "conns": 16,
+    "rate": "none",
+    "requests": 97548,
+    "rps": 9752.214338849499,
+    "p50": 1.492,
+    "p95": 2.863,
+    "p99": 4.389,
+    "p999": 7.610945,
+    "max": 12.872,
+    "cpu_us_req": 375.4049288555378,
+    "gw_rss_mib": 11.10546875,
+    "gw_hwm_mib": 11.10546875,
+    "extra": "bytes=1024",
+    "status": {
+      "200": 97534
+    },
+    "errors": {
+      "aborted due to deadline": 14
+    }
+  },
+  {
+    "phase": "body",
+    "scenario": "gateway-1k",
+    "conns": 16,
+    "rate": "none",
+    "requests": 97934,
+    "rps": 9789.432386127404,
+    "p50": 1.493,
+    "p95": 2.818,
+    "p99": 4.319,
+    "p999": 7.784345,
+    "max": 14.571,
+    "cpu_us_req": 373.41474870831377,
+    "gw_rss_mib": 11.2734375,
+    "gw_hwm_mib": 11.2734375,
+    "extra": "bytes=1024",
+    "status": {
+      "200": 97918
+    },
+    "errors": {
+      "aborted due to deadline": 16
+    }
+  },
+  {
+    "phase": "body",
+    "scenario": "gateway-1m",
+    "conns": 16,
+    "rate": "none",
+    "requests": 95648,
+    "rps": 9562.6864215777,
+    "p50": 1.523,
+    "p95": 2.943,
+    "p99": 4.419,
+    "p999": 7.868047,
+    "max": 18.06,
+    "cpu_us_req": 383.2803613248578,
+    "gw_rss_mib": 11.16796875,
+    "gw_hwm_mib": 11.40625,
+    "extra": "bytes=1048576",
+    "status": {
+      "200": 95632
+    },
+    "errors": {
+      "aborted due to deadline": 16
+    }
+  },
+  {
+    "phase": "body",
+    "scenario": "gateway-1m",
+    "conns": 16,
+    "rate": "none",
+    "requests": 97497,
+    "rps": 9747.329032393638,
+    "p50": 1.501,
+    "p95": 2.85,
+    "p99": 4.317,
+    "p999": 7.546543,
+    "max": 13.17,
+    "cpu_us_req": 376.9346749130743,
+    "gw_rss_mib": 11.28125,
+    "gw_hwm_mib": 11.40625,
+    "extra": "bytes=1048576",
+    "status": {
+      "200": 97483
+    },
+    "errors": {
+      "aborted due to deadline": 14
+    }
+  },
+  {
+    "phase": "body",
+    "scenario": "gateway-1m",
+    "conns": 16,
+    "rate": "none",
+    "requests": 97200,
+    "rps": 9716.833003307747,
+    "p50": 1.5,
+    "p95": 2.87,
+    "p99": 4.439,
+    "p999": 8.148779,
+    "max": 16.255,
+    "cpu_us_req": 378.1893004115226,
+    "gw_rss_mib": 11.2734375,
+    "gw_hwm_mib": 11.40625,
+    "extra": "bytes=1048576",
+    "status": {
+      "200": 97184
+    },
+    "errors": {
+      "aborted due to deadline": 16
+    }
+  },
+  {
+    "phase": "body",
+    "scenario": "gateway-64k",
+    "conns": 16,
+    "rate": "none",
+    "requests": 97676,
+    "rps": 9765.037835701616,
+    "p50": 1.495,
+    "p95": 2.845,
+    "p99": 4.436,
+    "p999": 7.421442000000001,
+    "max": 12.241,
+    "cpu_us_req": 375.9367705475244,
+    "gw_rss_mib": 11.12890625,
+    "gw_hwm_mib": 11.12890625,
+    "extra": "bytes=65536",
+    "status": {
+      "200": 97660
+    },
+    "errors": {
+      "aborted due to deadline": 16
+    }
+  },
+  {
+    "phase": "body",
+    "scenario": "gateway-64k",
+    "conns": 16,
+    "rate": "none",
+    "requests": 96900,
+    "rps": 9687.233869460702,
+    "p50": 1.504,
+    "p95": 2.879,
+    "p99": 4.464,
+    "p999": 7.687241,
+    "max": 11.696,
+    "cpu_us_req": 376.4705882352941,
+    "gw_rss_mib": 11.1875,
+    "gw_hwm_mib": 11.1875,
+    "extra": "bytes=65536",
+    "status": {
+      "200": 96885
+    },
+    "errors": {
+      "aborted due to deadline": 15
+    }
+  },
+  {
+    "phase": "body",
+    "scenario": "gateway-64k",
+    "conns": 16,
+    "rate": "none",
+    "requests": 69809,
+    "rps": 6979.057316007326,
+    "p50": 1.577,
+    "p95": 5.531,
+    "p99": 15.895,
+    "p999": 38.581921,
+    "max": 86.393,
+    "cpu_us_req": 485.03774584938907,
+    "gw_rss_mib": 11.32421875,
+    "gw_hwm_mib": 11.40625,
+    "extra": "bytes=65536",
+    "status": {
+      "200": 69793
+    },
+    "errors": {
+      "aborted due to deadline": 16
+    }
+  },
+  {
+    "phase": "body",
+    "scenario": "gateway-8m",
+    "conns": 16,
+    "rate": "none",
+    "requests": 93572,
+    "rps": 9354.02734964449,
+    "p50": 1.541,
+    "p95": 3.048,
+    "p99": 4.754,
+    "p999": 8.684664,
+    "max": 24.889,
+    "cpu_us_req": 390.92891035779934,
+    "gw_rss_mib": 11.1640625,
+    "gw_hwm_mib": 11.40625,
+    "extra": "bytes=8388608",
+    "status": {
+      "200": 93557
+    },
+    "errors": {
+      "aborted due to deadline": 15
+    }
+  },
+  {
+    "phase": "body",
+    "scenario": "gateway-8m",
+    "conns": 16,
+    "rate": "none",
+    "requests": 93522,
+    "rps": 9349.256525886747,
+    "p50": 1.535,
+    "p95": 3.08,
+    "p99": 4.879,
+    "p999": 8.312361000000001,
+    "max": 14.773,
+    "cpu_us_req": 389.32015996236174,
+    "gw_rss_mib": 11.0546875,
+    "gw_hwm_mib": 11.40625,
+    "extra": "bytes=8388608",
+    "status": {
+      "200": 93507
+    },
+    "errors": {
+      "aborted due to deadline": 15
+    }
+  },
+  {
+    "phase": "body",
+    "scenario": "gateway-8m",
+    "conns": 16,
+    "rate": "none",
+    "requests": 94122,
+    "rps": 9409.73893735742,
+    "p50": 1.524,
+    "p95": 3.035,
+    "p99": 5.03,
+    "p999": 9.451868000000001,
+    "max": 27.063,
+    "cpu_us_req": 385.7759078642613,
+    "gw_rss_mib": 11.18359375,
+    "gw_hwm_mib": 11.40625,
+    "extra": "bytes=8388608",
+    "status": {
+      "200": 94106
+    },
+    "errors": {
+      "aborted due to deadline": 16
+    }
+  },
+  {
+    "phase": "feature",
+    "scenario": "artifact-apim",
+    "conns": 64,
+    "rate": "none",
+    "requests": 93878,
+    "rps": 9382.140463947919,
+    "p50": 6.682,
+    "p95": 10.077,
+    "p99": 12.677,
+    "p999": 20.339723,
+    "max": 35.037,
+    "cpu_us_req": 421.82406953705873,
+    "gw_rss_mib": 16.19921875,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 93814
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "feature",
+    "scenario": "artifact-apim",
+    "conns": 64,
+    "rate": "none",
+    "requests": 93594,
+    "rps": 9354.985910705444,
+    "p50": 6.689,
+    "p95": 10.065,
+    "p99": 12.906,
+    "p999": 20.428425,
+    "max": 33.547,
+    "cpu_us_req": 422.14244502852745,
+    "gw_rss_mib": 16.23828125,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 93530
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "feature",
+    "scenario": "artifact-apim",
+    "conns": 64,
+    "rate": "none",
+    "requests": 95013,
+    "rps": 9496.131088716504,
+    "p50": 6.617,
+    "p95": 9.827,
+    "p99": 12.025,
+    "p999": 18.482713,
+    "max": 34.432,
+    "cpu_us_req": 417.3113152936967,
+    "gw_rss_mib": 16.29296875,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 94949
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "feature",
+    "scenario": "artifact-synapse-call",
+    "conns": 64,
+    "rate": "none",
+    "requests": 90283,
+    "rps": 9025.031577594149,
+    "p50": 6.91,
+    "p95": 10.454,
+    "p99": 13.577,
+    "p999": 24.788149999999998,
+    "max": 45.256,
+    "cpu_us_req": 439.28535826235276,
+    "gw_rss_mib": 16.171875,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 90219
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "feature",
+    "scenario": "artifact-synapse-call",
+    "conns": 64,
+    "rate": "none",
+    "requests": 92227,
+    "rps": 9219.241345371913,
+    "p50": 6.832,
+    "p95": 10.14,
+    "p99": 12.05,
+    "p999": 16.339999000000002,
+    "max": 31.701,
+    "cpu_us_req": 431.0017673783165,
+    "gw_rss_mib": 16.20703125,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 92163
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "feature",
+    "scenario": "artifact-synapse-call",
+    "conns": 64,
+    "rate": "none",
+    "requests": 91173,
+    "rps": 9112.828057331013,
+    "p50": 6.869,
+    "p95": 10.368,
+    "p99": 13.039,
+    "p999": 20.770126,
+    "max": 34.724,
+    "cpu_us_req": 434.5584767420179,
+    "gw_rss_mib": 16.25,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 91109
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "feature",
+    "scenario": "artifact-synapse",
+    "conns": 64,
+    "rate": "none",
+    "requests": 111819,
+    "rps": 11177.407615452123,
+    "p50": 5.685,
+    "p95": 9.246,
+    "p99": 10.802,
+    "p999": 12.564475999999999,
+    "max": 15.108,
+    "cpu_us_req": 357.5420992854523,
+    "gw_rss_mib": 14.01171875,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 111755
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "feature",
+    "scenario": "artifact-synapse",
+    "conns": 64,
+    "rate": "none",
+    "requests": 89512,
+    "rps": 8947.20988438554,
+    "p50": 6.855,
+    "p95": 12.06,
+    "p99": 17.567,
+    "p999": 33.209801999999996,
+    "max": 48.114,
+    "cpu_us_req": 446.53230851729376,
+    "gw_rss_mib": 13.95703125,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 89449
+    },
+    "errors": {
+      "aborted due to deadline": 63
+    }
+  },
+  {
+    "phase": "feature",
+    "scenario": "artifact-synapse",
+    "conns": 64,
+    "rate": "none",
+    "requests": 88312,
+    "rps": 8828.013266419492,
+    "p50": 6.971,
+    "p95": 12.591,
+    "p99": 18.392,
+    "p999": 25.866756000000002,
+    "max": 42.028,
+    "cpu_us_req": 451.8072289156626,
+    "gw_rss_mib": 13.91796875,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 88248
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "feature",
+    "scenario": "direct",
+    "conns": 64,
+    "rate": "none",
+    "requests": 164487,
+    "rps": 16442.515701831537,
+    "p50": 3.279,
+    "p95": 9.581,
+    "p99": 12.662,
+    "p999": 16.890603000000002,
+    "max": 22.659,
+    "cpu_us_req": 0.12159015606096531,
+    "gw_rss_mib": 26.1015625,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 164423
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "feature",
+    "scenario": "direct",
+    "conns": 64,
+    "rate": "none",
+    "requests": 177079,
+    "rps": 17701.510269906514,
+    "p50": 3.057,
+    "p95": 8.736,
+    "p99": 11.628,
+    "p999": 17.139107,
+    "max": 29.339,
+    "cpu_us_req": null,
+    "gw_rss_mib": 26.1015625,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 177015
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "feature",
+    "scenario": "direct",
+    "conns": 64,
+    "rate": "none",
+    "requests": 178769,
+    "rps": 17870.482179096165,
+    "p50": 3.037,
+    "p95": 8.682,
+    "p99": 11.413,
+    "p999": 15.196895999999999,
+    "max": 22.56,
+    "cpu_us_req": null,
+    "gw_rss_mib": 25.9765625,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 178705
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "feature",
+    "scenario": "gateway-anon",
+    "conns": 64,
+    "rate": "none",
+    "requests": 127162,
+    "rps": 12711.975219527703,
+    "p50": 4.445,
+    "p95": 11.129,
+    "p99": 14.273,
+    "p999": 23.013638,
+    "max": 49.524,
+    "cpu_us_req": 257.4668533052327,
+    "gw_rss_mib": 16.984375,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 127098
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "feature",
+    "scenario": "gateway-anon",
+    "conns": 64,
+    "rate": "none",
+    "requests": 127073,
+    "rps": 12701.626113756043,
+    "p50": 4.491,
+    "p95": 11.051,
+    "p99": 13.972,
+    "p999": 20.017822000000002,
+    "max": 29.409,
+    "cpu_us_req": 258.82760303132847,
+    "gw_rss_mib": 16.23046875,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 127009
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "feature",
+    "scenario": "gateway-anon",
+    "conns": 64,
+    "rate": "none",
+    "requests": 128997,
+    "rps": 12893.249440260142,
+    "p50": 4.411,
+    "p95": 10.997,
+    "p99": 13.82,
+    "p999": 18.368812000000002,
+    "max": 27.157,
+    "cpu_us_req": 255.04469096180532,
+    "gw_rss_mib": 16.3515625,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 128934
+    },
+    "errors": {
+      "aborted due to deadline": 63
+    }
+  },
+  {
+    "phase": "feature",
+    "scenario": "gateway-jwt-introspect",
+    "conns": 64,
+    "rate": "none",
+    "requests": 101081,
+    "rps": 10103.330028961056,
+    "p50": 6.147,
+    "p95": 9.751,
+    "p99": 12.62,
+    "p999": 20.274819,
+    "max": 41.217,
+    "cpu_us_req": 388.698172752545,
+    "gw_rss_mib": 17.15234375,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 101017
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "feature",
+    "scenario": "gateway-jwt-introspect",
+    "conns": 64,
+    "rate": "none",
+    "requests": 101889,
+    "rps": 10185.054277299212,
+    "p50": 6.121,
+    "p95": 9.546,
+    "p99": 12.265,
+    "p999": 19.595019,
+    "max": 37.873,
+    "cpu_us_req": 386.79347132663975,
+    "gw_rss_mib": 17.05078125,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 101825
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "feature",
+    "scenario": "gateway-jwt-introspect",
+    "conns": 64,
+    "rate": "none",
+    "requests": 98791,
+    "rps": 9874.969326005852,
+    "p50": 6.259,
+    "p95": 10.099,
+    "p99": 13.437,
+    "p999": 21.342228000000002,
+    "max": 40.843,
+    "cpu_us_req": 400.0364405664484,
+    "gw_rss_mib": 16.99609375,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 98728
+    },
+    "errors": {
+      "aborted due to deadline": 63
+    }
+  },
+  {
+    "phase": "feature",
+    "scenario": "gateway-jwt",
+    "conns": 64,
+    "rate": "none",
+    "requests": 101525,
+    "rps": 10149.381197666708,
+    "p50": 6.163,
+    "p95": 9.519,
+    "p99": 11.95,
+    "p999": 17.547407,
+    "max": 33.738,
+    "cpu_us_req": 387.9832553558237,
+    "gw_rss_mib": 15.98046875,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 101461
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "feature",
+    "scenario": "gateway-jwt",
+    "conns": 64,
+    "rate": "none",
+    "requests": 99235,
+    "rps": 9913.342956342427,
+    "p50": 6.221,
+    "p95": 10.043,
+    "p99": 13.745,
+    "p999": 21.62623,
+    "max": 45.516,
+    "cpu_us_req": 396.5334811306495,
+    "gw_rss_mib": 16.3046875,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 99172
+    },
+    "errors": {
+      "aborted due to deadline": 63
+    }
+  },
+  {
+    "phase": "feature",
+    "scenario": "gateway-jwt",
+    "conns": 64,
+    "rate": "none",
+    "requests": 97862,
+    "rps": 9782.314677864411,
+    "p50": 6.294,
+    "p95": 10.271,
+    "p99": 13.987,
+    "p999": 22.714839,
+    "max": 41.896,
+    "cpu_us_req": 401.074983139523,
+    "gw_rss_mib": 15.9765625,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 97798
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "feature",
+    "scenario": "gateway-self",
+    "conns": 64,
+    "rate": "none",
+    "requests": 499224,
+    "rps": 49904.94885820565,
+    "p50": 1.191,
+    "p95": 2.277,
+    "p99": 4.278,
+    "p999": 8.492352,
+    "max": 16.732,
+    "cpu_us_req": 78.9825809656587,
+    "gw_rss_mib": 19.32421875,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 499160
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "feature",
+    "scenario": "gateway-self",
+    "conns": 64,
+    "rate": "none",
+    "requests": 510208,
+    "rps": 50993.04580588774,
+    "p50": 1.174,
+    "p95": 2.175,
+    "p99": 3.766,
+    "p999": 8.061449,
+    "max": 40.321,
+    "cpu_us_req": 77.2822064726543,
+    "gw_rss_mib": 19.59765625,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 510150
+    },
+    "errors": {
+      "aborted due to deadline": 58
+    }
+  },
+  {
+    "phase": "feature",
+    "scenario": "gateway-self",
+    "conns": 64,
+    "rate": "none",
+    "requests": 507833,
+    "rps": 50757.94395538559,
+    "p50": 1.186,
+    "p95": 2.158,
+    "p99": 3.661,
+    "p999": 8.39405,
+    "max": 16.688,
+    "cpu_us_req": 77.5648687659132,
+    "gw_rss_mib": 14.61328125,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 507770
+    },
+    "errors": {
+      "aborted due to deadline": 63
+    }
+  },
+  {
+    "phase": "idp",
+    "scenario": "jwks",
+    "conns": 32,
+    "rate": "none",
+    "requests": 612796,
+    "rps": 61253.49058325726,
+    "p50": 0.414,
+    "p95": 0.946,
+    "p99": 4.243,
+    "p999": 8.267854999999999,
+    "max": 16.328,
+    "cpu_us_req": 30.95646838425838,
+    "gw_rss_mib": 5.05859375,
+    "gw_hwm_mib": 5.43359375,
+    "extra": "",
+    "status": {
+      "200": 612765
+    },
+    "errors": {
+      "aborted due to deadline": 31
+    }
+  },
+  {
+    "phase": "idp",
+    "scenario": "jwks",
+    "conns": 32,
+    "rate": "none",
+    "requests": 605703,
+    "rps": 60530.992626132414,
+    "p50": 0.425,
+    "p95": 0.979,
+    "p99": 3.94,
+    "p999": 8.252056000000001,
+    "max": 16.558,
+    "cpu_us_req": 31.40152847187483,
+    "gw_rss_mib": 5.125,
+    "gw_hwm_mib": 5.43359375,
+    "extra": "",
+    "status": {
+      "200": 605671
+    },
+    "errors": {
+      "aborted due to deadline": 32
+    }
+  },
+  {
+    "phase": "idp",
+    "scenario": "jwks",
+    "conns": 32,
+    "rate": "none",
+    "requests": 622503,
+    "rps": 62210.40455465366,
+    "p50": 0.427,
+    "p95": 0.911,
+    "p99": 3.3,
+    "p999": 8.214755,
+    "max": 16.371,
+    "cpu_us_req": 30.778968133486906,
+    "gw_rss_mib": 5.10546875,
+    "gw_hwm_mib": 5.43359375,
+    "extra": "",
+    "status": {
+      "200": 622474
+    },
+    "errors": {
+      "aborted due to deadline": 29
+    }
+  },
+  {
+    "phase": "idp",
+    "scenario": "token-issue",
+    "conns": 32,
+    "rate": "none",
+    "requests": 158798,
+    "rps": 15873.903506789004,
+    "p50": 1.93,
+    "p95": 3.104,
+    "p99": 3.773,
+    "p999": 5.105236,
+    "max": 11.066,
+    "cpu_us_req": 125.69427826546935,
+    "gw_rss_mib": 5.078125,
+    "gw_hwm_mib": 5.37890625,
+    "extra": "",
+    "status": {
+      "200": 158766
+    },
+    "errors": {
+      "aborted due to deadline": 32
+    }
+  },
+  {
+    "phase": "idp",
+    "scenario": "token-issue",
+    "conns": 32,
+    "rate": "none",
+    "requests": 122578,
+    "rps": 12254.61118840791,
+    "p50": 2.492,
+    "p95": 4.004,
+    "p99": 4.917,
+    "p999": 6.319845,
+    "max": 8.57,
+    "cpu_us_req": 162.91667346505898,
+    "gw_rss_mib": 5.12109375,
+    "gw_hwm_mib": 5.38671875,
+    "extra": "",
+    "status": {
+      "200": 122547
+    },
+    "errors": {
+      "aborted due to deadline": 31
+    }
+  },
+  {
+    "phase": "idp",
+    "scenario": "token-issue",
+    "conns": 32,
+    "rate": "none",
+    "requests": 123531,
+    "rps": 12349.781947034944,
+    "p50": 2.486,
+    "p95": 3.939,
+    "p99": 4.834,
+    "p999": 5.880341,
+    "max": 8.034,
+    "cpu_us_req": 161.49792359812517,
+    "gw_rss_mib": 5.08984375,
+    "gw_hwm_mib": 5.38671875,
+    "extra": "",
+    "status": {
+      "200": 123499
+    },
+    "errors": {
+      "aborted due to deadline": 32
+    }
+  },
+  {
+    "phase": "openloop",
+    "scenario": "direct",
+    "conns": 128,
+    "rate": "10000",
+    "requests": 99990,
+    "rps": 9996.025970358067,
+    "p50": 0.706,
+    "p95": 2.133,
+    "p99": 12.244,
+    "p999": 32.579107,
+    "max": 44.809,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.76171875,
+    "gw_hwm_mib": 7.76171875,
+    "extra": "",
+    "status": {
+      "200": 99989
+    },
+    "errors": {
+      "aborted due to deadline": 1
+    }
+  },
+  {
+    "phase": "openloop",
+    "scenario": "direct",
+    "conns": 128,
+    "rate": "10000",
+    "requests": 100002,
+    "rps": 9996.928156368036,
+    "p50": 0.678,
+    "p95": 1.627,
+    "p99": 3.085,
+    "p999": 5.463334000000001,
+    "max": 9.458,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.76171875,
+    "gw_hwm_mib": 7.76171875,
+    "extra": "",
+    "status": {
+      "200": 99998
+    },
+    "errors": {
+      "aborted due to deadline": 4
+    }
+  },
+  {
+    "phase": "openloop",
+    "scenario": "direct",
+    "conns": 128,
+    "rate": "10000",
+    "requests": 99993,
+    "rps": 9996.704734490799,
+    "p50": 0.574,
+    "p95": 1.403,
+    "p99": 3.156,
+    "p999": 25.935363,
+    "max": 34.131,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.76171875,
+    "gw_hwm_mib": 7.76171875,
+    "extra": "",
+    "status": {
+      "200": 99989
+    },
+    "errors": {
+      "aborted due to deadline": 4
+    }
+  },
+  {
+    "phase": "openloop",
+    "scenario": "direct",
+    "conns": 128,
+    "rate": "2000",
+    "requests": 20005,
+    "rps": 2000.0143855071199,
+    "p50": 0.565,
+    "p95": 0.751,
+    "p99": 0.857,
+    "p999": 1.1254069999999998,
+    "max": 2.877,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.76171875,
+    "gw_hwm_mib": 7.76171875,
+    "extra": "",
+    "status": {
+      "200": 19998
+    },
+    "errors": {
+      "aborted due to deadline": 7
+    }
+  },
+  {
+    "phase": "openloop",
+    "scenario": "direct",
+    "conns": 128,
+    "rate": "2000",
+    "requests": 19998,
+    "rps": 1999.460854848884,
+    "p50": 0.575,
+    "p95": 0.755,
+    "p99": 0.905,
+    "p999": 1.3200079999999998,
+    "max": 1.964,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.76171875,
+    "gw_hwm_mib": 7.76171875,
+    "extra": "",
+    "status": {
+      "200": 19998
+    },
+    "errors": {}
+  },
+  {
+    "phase": "openloop",
+    "scenario": "direct",
+    "conns": 128,
+    "rate": "2000",
+    "requests": 20006,
+    "rps": 2000.10682425984,
+    "p50": 0.553,
+    "p95": 0.751,
+    "p99": 0.873,
+    "p999": 1.1631070000000001,
+    "max": 2.815,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.76171875,
+    "gw_hwm_mib": 7.76171875,
+    "extra": "",
+    "status": {
+      "200": 19999
+    },
+    "errors": {
+      "aborted due to deadline": 7
+    }
+  },
+  {
+    "phase": "openloop",
+    "scenario": "direct",
+    "conns": 128,
+    "rate": "5000",
+    "requests": 50000,
+    "rps": 4998.73574424937,
+    "p50": 0.567,
+    "p95": 0.959,
+    "p99": 1.181,
+    "p999": 4.210727,
+    "max": 14.336,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.76171875,
+    "gw_hwm_mib": 7.76171875,
+    "extra": "",
+    "status": {
+      "200": 49998
+    },
+    "errors": {
+      "aborted due to deadline": 2
+    }
+  },
+  {
+    "phase": "openloop",
+    "scenario": "direct",
+    "conns": 128,
+    "rate": "5000",
+    "requests": 49995,
+    "rps": 4998.57509765424,
+    "p50": 0.519,
+    "p95": 0.951,
+    "p99": 1.099,
+    "p999": 1.471209,
+    "max": 4.587,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.76171875,
+    "gw_hwm_mib": 7.76171875,
+    "extra": "",
+    "status": {
+      "200": 49994
+    },
+    "errors": {
+      "aborted due to deadline": 1
+    }
+  },
+  {
+    "phase": "openloop",
+    "scenario": "direct",
+    "conns": 128,
+    "rate": "5000",
+    "requests": 49993,
+    "rps": 4998.309950259813,
+    "p50": 0.486,
+    "p95": 0.914,
+    "p99": 1.099,
+    "p999": 1.60001,
+    "max": 3.197,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.76171875,
+    "gw_hwm_mib": 7.76171875,
+    "extra": "",
+    "status": {
+      "200": 49992
+    },
+    "errors": {
+      "aborted due to deadline": 1
+    }
+  },
+  {
+    "phase": "openloop",
+    "scenario": "gateway-jwt",
+    "conns": 128,
+    "rate": "10000",
+    "requests": 84344,
+    "rps": 8427.285007600141,
+    "p50": 1045.932,
+    "p95": 1477.86,
+    "p99": 1574.708,
+    "p999": 1583.663591,
+    "max": 1597.191,
+    "cpu_us_req": 460.9693635587594,
+    "gw_rss_mib": 21.00390625,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 84257
+    },
+    "errors": {
+      "aborted due to deadline": 87
+    }
+  },
+  {
+    "phase": "openloop",
+    "scenario": "gateway-jwt",
+    "conns": 128,
+    "rate": "10000",
+    "requests": 97720,
+    "rps": 9762.939587876752,
+    "p50": 352.642,
+    "p95": 493.341,
+    "p99": 504.2,
+    "p999": 510.325861,
+    "max": 517.346,
+    "cpu_us_req": 404.83012689316416,
+    "gw_rss_mib": 20.859375,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 97648
+    },
+    "errors": {
+      "aborted due to deadline": 72
+    }
+  },
+  {
+    "phase": "openloop",
+    "scenario": "gateway-jwt",
+    "conns": 128,
+    "rate": "10000",
+    "requests": 99989,
+    "rps": 9996.26020859626,
+    "p50": 11.127,
+    "p95": 67.824,
+    "p99": 74.746,
+    "p999": 80.249871,
+    "max": 90.357,
+    "cpu_us_req": 385.54240966506313,
+    "gw_rss_mib": 20.3359375,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 99989
+    },
+    "errors": {}
+  },
+  {
+    "phase": "openloop",
+    "scenario": "gateway-jwt",
+    "conns": 128,
+    "rate": "2000",
+    "requests": 19999,
+    "rps": 1999.4271534730478,
+    "p50": 0.879,
+    "p95": 1.414,
+    "p99": 1.517,
+    "p999": 2.061312,
+    "max": 3.445,
+    "cpu_us_req": 382.51912595629784,
+    "gw_rss_mib": 17.25390625,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 19998
+    },
+    "errors": {
+      "aborted due to deadline": 1
+    }
+  },
+  {
+    "phase": "openloop",
+    "scenario": "gateway-jwt",
+    "conns": 128,
+    "rate": "2000",
+    "requests": 20000,
+    "rps": 1999.493100506118,
+    "p50": 0.861,
+    "p95": 1.405,
+    "p99": 1.502,
+    "p999": 1.78181,
+    "max": 3.834,
+    "cpu_us_req": 377.0,
+    "gw_rss_mib": 16.5859375,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 19998
+    },
+    "errors": {
+      "aborted due to deadline": 2
+    }
+  },
+  {
+    "phase": "openloop",
+    "scenario": "gateway-jwt",
+    "conns": 128,
+    "rate": "2000",
+    "requests": 20000,
+    "rps": 1999.5236206956542,
+    "p50": 0.862,
+    "p95": 1.4,
+    "p99": 1.489,
+    "p999": 1.826511,
+    "max": 4.14,
+    "cpu_us_req": 374.5,
+    "gw_rss_mib": 15.2734375,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 19999
+    },
+    "errors": {
+      "aborted due to deadline": 1
+    }
+  },
+  {
+    "phase": "openloop",
+    "scenario": "gateway-jwt",
+    "conns": 128,
+    "rate": "5000",
+    "requests": 50001,
+    "rps": 4998.807221973033,
+    "p50": 0.94,
+    "p95": 1.585,
+    "p99": 2.69,
+    "p999": 5.167031,
+    "max": 12.674,
+    "cpu_us_req": 351.3929721405572,
+    "gw_rss_mib": 17.40625,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 49999
+    },
+    "errors": {
+      "aborted due to deadline": 2
+    }
+  },
+  {
+    "phase": "openloop",
+    "scenario": "gateway-jwt",
+    "conns": 128,
+    "rate": "5000",
+    "requests": 50001,
+    "rps": 4998.304866804376,
+    "p50": 0.924,
+    "p95": 1.546,
+    "p99": 2.431,
+    "p999": 9.356756,
+    "max": 16.114,
+    "cpu_us_req": 342.99314013719726,
+    "gw_rss_mib": 16.67578125,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 49995
+    },
+    "errors": {
+      "aborted due to deadline": 6
+    }
+  },
+  {
+    "phase": "openloop",
+    "scenario": "gateway-jwt",
+    "conns": 128,
+    "rate": "5000",
+    "requests": 49998,
+    "rps": 4998.888456689034,
+    "p50": 0.948,
+    "p95": 1.594,
+    "p99": 2.41,
+    "p999": 8.32785,
+    "max": 12.823,
+    "cpu_us_req": 350.0140005600224,
+    "gw_rss_mib": 15.796875,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 49996
+    },
+    "errors": {
+      "aborted due to deadline": 2
+    }
+  },
+  {
+    "phase": "quota",
+    "scenario": "gateway-jwt-memory-quota",
+    "conns": 64,
+    "rate": "none",
+    "requests": 101092,
+    "rps": 10103.341907574173,
+    "p50": 6.133,
+    "p95": 9.889,
+    "p99": 12.72,
+    "p999": 18.059407,
+    "max": 28.539,
+    "cpu_us_req": 390.5353539350295,
+    "gw_rss_mib": 14.4921875,
+    "gw_hwm_mib": 14.859375,
+    "extra": "",
+    "status": {
+      "200": 101028
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "quota",
+    "scenario": "gateway-jwt-memory-quota",
+    "conns": 64,
+    "rate": "none",
+    "requests": 99362,
+    "rps": 9932.614422539824,
+    "p50": 6.225,
+    "p95": 10.119,
+    "p99": 13.46,
+    "p999": 20.093317,
+    "max": 34.922,
+    "cpu_us_req": 397.23435518608727,
+    "gw_rss_mib": 14.484375,
+    "gw_hwm_mib": 14.89453125,
+    "extra": "",
+    "status": {
+      "200": 99299
+    },
+    "errors": {
+      "aborted due to deadline": 63
+    }
+  },
+  {
+    "phase": "quota",
+    "scenario": "gateway-jwt-memory-quota",
+    "conns": 64,
+    "rate": "none",
+    "requests": 100044,
+    "rps": 9997.984191564834,
+    "p50": 6.18,
+    "p95": 10.026,
+    "p99": 13.268,
+    "p999": 19.742617,
+    "max": 41.208,
+    "cpu_us_req": 393.0270680900404,
+    "gw_rss_mib": 14.71484375,
+    "gw_hwm_mib": 15.2109375,
+    "extra": "",
+    "status": {
+      "200": 99980
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "quota",
+    "scenario": "gateway-jwt-redis-quota",
+    "conns": 64,
+    "rate": "none",
+    "requests": 85585,
+    "rps": 8553.948661187678,
+    "p50": 6.817,
+    "p95": 13.682,
+    "p99": 19.518,
+    "p999": 28.290667,
+    "max": 36.612,
+    "cpu_us_req": 414.90915464158434,
+    "gw_rss_mib": 15.453125,
+    "gw_hwm_mib": 16.109375,
+    "extra": "",
+    "status": {
+      "200": 85521
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "quota",
+    "scenario": "gateway-jwt-redis-quota",
+    "conns": 64,
+    "rate": "none",
+    "requests": 83900,
+    "rps": 8385.575710717438,
+    "p50": 6.885,
+    "p95": 14.32,
+    "p99": 20.907,
+    "p999": 27.967865,
+    "max": 40.485,
+    "cpu_us_req": 417.7592371871275,
+    "gw_rss_mib": 15.53125,
+    "gw_hwm_mib": 16.109375,
+    "extra": "",
+    "status": {
+      "200": 83838
+    },
+    "errors": {
+      "aborted due to deadline": 62
+    }
+  },
+  {
+    "phase": "quota",
+    "scenario": "gateway-jwt-redis-quota",
+    "conns": 64,
+    "rate": "none",
+    "requests": 77130,
+    "rps": 7709.832031560199,
+    "p50": 7.182,
+    "p95": 16.673,
+    "p99": 25.993,
+    "p999": 39.774034,
+    "max": 67.615,
+    "cpu_us_req": 446.51886425515363,
+    "gw_rss_mib": 16.16796875,
+    "gw_hwm_mib": 16.29296875,
+    "extra": "",
+    "status": {
+      "200": 77066
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "quota-rate",
+    "scenario": "gateway-jwt-memory-quota",
+    "conns": 128,
+    "rate": "5000",
+    "requests": 75000,
+    "rps": 4999.339554915733,
+    "p50": 0.862,
+    "p95": 1.497,
+    "p99": 2.301,
+    "p999": 17.140322,
+    "max": 29.674,
+    "cpu_us_req": 306.26666666666665,
+    "gw_rss_mib": 14.9296875,
+    "gw_hwm_mib": 19.42578125,
+    "extra": "",
+    "status": {
+      "200": 74995
+    },
+    "errors": {
+      "aborted due to deadline": 5
+    }
+  },
+  {
+    "phase": "quota-rate",
+    "scenario": "gateway-jwt-memory-quota",
+    "conns": 128,
+    "rate": "5000",
+    "requests": 74992,
+    "rps": 4998.6898622641675,
+    "p50": 1.067,
+    "p95": 1.99,
+    "p99": 5.169,
+    "p999": 12.15839,
+    "max": 28.076,
+    "cpu_us_req": 389.24151909537017,
+    "gw_rss_mib": 13.63671875,
+    "gw_hwm_mib": 19.42578125,
+    "extra": "",
+    "status": {
+      "200": 74991
+    },
+    "errors": {
+      "aborted due to deadline": 1
+    }
+  },
+  {
+    "phase": "quota-rate",
+    "scenario": "gateway-jwt-memory-quota",
+    "conns": 128,
+    "rate": "5000",
+    "requests": 74999,
+    "rps": 4998.814954462149,
+    "p50": 1.015,
+    "p95": 2.063,
+    "p99": 13.152,
+    "p999": 40.113481,
+    "max": 58.37,
+    "cpu_us_req": 377.0716942892572,
+    "gw_rss_mib": 14.890625,
+    "gw_hwm_mib": 19.42578125,
+    "extra": "",
+    "status": {
+      "200": 74997
+    },
+    "errors": {
+      "aborted due to deadline": 2
+    }
+  },
+  {
+    "phase": "quota-rate",
+    "scenario": "gateway-jwt-redis-quota",
+    "conns": 128,
+    "rate": "5000",
+    "requests": 75001,
+    "rps": 4998.090854710588,
+    "p50": 2.253,
+    "p95": 4.278,
+    "p99": 7.355,
+    "p999": 12.975985000000001,
+    "max": 26.552,
+    "cpu_us_req": 465.7271236383515,
+    "gw_rss_mib": 16.22265625,
+    "gw_hwm_mib": 20.70703125,
+    "extra": "",
+    "status": {
+      "200": 75000
+    },
+    "errors": {
+      "aborted due to deadline": 1
+    }
+  },
+  {
+    "phase": "quota-rate",
+    "scenario": "gateway-jwt-redis-quota",
+    "conns": 128,
+    "rate": "5000",
+    "requests": 74997,
+    "rps": 4998.715543992125,
+    "p50": 2.255,
+    "p95": 4.256,
+    "p99": 7.029,
+    "p999": 10.691473,
+    "max": 16.295,
+    "cpu_us_req": 467.61870474818994,
+    "gw_rss_mib": 15.46875,
+    "gw_hwm_mib": 20.70703125,
+    "extra": "",
+    "status": {
+      "200": 74992
+    },
+    "errors": {
+      "aborted due to deadline": 5
+    }
+  },
+  {
+    "phase": "quota-rate",
+    "scenario": "gateway-jwt-redis-quota",
+    "conns": 128,
+    "rate": "5000",
+    "requests": 74998,
+    "rps": 4998.668388213356,
+    "p50": 2.233,
+    "p95": 4.175,
+    "p99": 7.048,
+    "p999": 16.766317,
+    "max": 25.883,
+    "cpu_us_req": 468.2791541107763,
+    "gw_rss_mib": 15.05078125,
+    "gw_hwm_mib": 20.70703125,
+    "extra": "",
+    "status": {
+      "200": 74997
+    },
+    "errors": {
+      "aborted due to deadline": 1
+    }
+  },
+  {
+    "phase": "soak",
+    "scenario": "gateway-jwt-soak",
+    "conns": 128,
+    "rate": "5000",
+    "requests": 1500001,
+    "rps": 4999.950720468552,
+    "p50": 0.96,
+    "p95": 1.795,
+    "p99": 11.064,
+    "p999": 98.17912700000001,
+    "max": 212.439,
+    "cpu_us_req": null,
+    "gw_rss_mib": 17.8359375,
+    "gw_hwm_mib": 22.88671875,
+    "extra": "",
+    "status": {
+      "200": 1499991,
+      "502": 5
+    },
+    "errors": {
+      "aborted due to deadline": 5
+    }
+  },
+  {
+    "phase": "soak",
+    "scenario": "gateway-jwt-soak",
+    "conns": 128,
+    "rate": "5000",
+    "requests": 1499998,
+    "rps": 4999.951614520387,
+    "p50": 0.95,
+    "p95": 1.874,
+    "p99": 536.615,
+    "p999": 1304.9805299999998,
+    "max": 1393.94,
+    "cpu_us_req": null,
+    "gw_rss_mib": 15.84375,
+    "gw_hwm_mib": 20.87109375,
+    "extra": "",
+    "status": {
+      "200": 1499997
+    },
+    "errors": {
+      "aborted due to deadline": 1
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "direct",
+    "conns": 128,
+    "rate": "none",
+    "requests": 88466,
+    "rps": 17678.985551104157,
+    "p50": 6.128,
+    "p95": 18.178,
+    "p99": 23.166,
+    "p999": 29.975188,
+    "max": 41.948,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.76171875,
+    "gw_hwm_mib": 7.76171875,
+    "extra": "",
+    "status": {
+      "200": 88338
+    },
+    "errors": {
+      "aborted due to deadline": 128
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "direct",
+    "conns": 128,
+    "rate": "none",
+    "requests": 88245,
+    "rps": 17639.448891085085,
+    "p50": 6.301,
+    "p95": 17.503,
+    "p99": 22.828,
+    "p999": 29.998289,
+    "max": 36.439,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.76171875,
+    "gw_hwm_mib": 7.76171875,
+    "extra": "",
+    "status": {
+      "200": 88117
+    },
+    "errors": {
+      "aborted due to deadline": 128
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "direct",
+    "conns": 128,
+    "rate": "none",
+    "requests": 72790,
+    "rps": 14545.198346215704,
+    "p50": 7.436,
+    "p95": 21.976,
+    "p99": 28.429,
+    "p999": 39.484249,
+    "max": 50.004,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.76171875,
+    "gw_hwm_mib": 7.76171875,
+    "extra": "",
+    "status": {
+      "200": 72662
+    },
+    "errors": {
+      "aborted due to deadline": 128
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "direct",
+    "conns": 1,
+    "rate": "none",
+    "requests": 29385,
+    "rps": 5875.751379328887,
+    "p50": 0.159,
+    "p95": 0.241,
+    "p99": 0.291,
+    "p999": 0.415703,
+    "max": 4.751,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.75390625,
+    "gw_hwm_mib": 7.75390625,
+    "extra": "",
+    "status": {
+      "200": 29384
+    },
+    "errors": {
+      "aborted due to deadline": 1
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "direct",
+    "conns": 1,
+    "rate": "none",
+    "requests": 23197,
+    "rps": 4637.506720258929,
+    "p50": 0.204,
+    "p95": 0.285,
+    "p99": 0.355,
+    "p999": 0.632704,
+    "max": 1.542,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.73828125,
+    "gw_hwm_mib": 7.73828125,
+    "extra": "",
+    "status": {
+      "200": 23196
+    },
+    "errors": {
+      "aborted due to deadline": 1
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "direct",
+    "conns": 1,
+    "rate": "none",
+    "requests": 23233,
+    "rps": 4645.003260620148,
+    "p50": 0.206,
+    "p95": 0.282,
+    "p99": 0.335,
+    "p999": 0.462903,
+    "max": 0.923,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.73828125,
+    "gw_hwm_mib": 7.73828125,
+    "extra": "",
+    "status": {
+      "200": 23233
+    },
+    "errors": {}
+  },
+  {
+    "phase": "sweep",
+    "scenario": "direct",
+    "conns": 256,
+    "rate": "none",
+    "requests": 83802,
+    "rps": 16733.58257315214,
+    "p50": 14.595,
+    "p95": 30.445,
+    "p99": 41.548,
+    "p999": 58.965171,
+    "max": 81.174,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.76171875,
+    "gw_hwm_mib": 7.76171875,
+    "extra": "",
+    "status": {
+      "200": 83547
+    },
+    "errors": {
+      "aborted due to deadline": 255
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "direct",
+    "conns": 256,
+    "rate": "none",
+    "requests": 85358,
+    "rps": 17052.346110744627,
+    "p50": 14.245,
+    "p95": 29.508,
+    "p99": 44.131,
+    "p999": 75.138475,
+    "max": 99.213,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.76171875,
+    "gw_hwm_mib": 7.76171875,
+    "extra": "",
+    "status": {
+      "200": 85102
+    },
+    "errors": {
+      "aborted due to deadline": 256
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "direct",
+    "conns": 256,
+    "rate": "none",
+    "requests": 86015,
+    "rps": 17184.14368104467,
+    "p50": 14.196,
+    "p95": 29.48,
+    "p99": 41.308,
+    "p999": 64.376901,
+    "max": 73.421,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.76171875,
+    "gw_hwm_mib": 7.76171875,
+    "extra": "",
+    "status": {
+      "200": 85760
+    },
+    "errors": {
+      "aborted due to deadline": 255
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "direct",
+    "conns": 32,
+    "rate": "none",
+    "requests": 89366,
+    "rps": 17865.45049282046,
+    "p50": 1.54,
+    "p95": 4.145,
+    "p99": 5.493,
+    "p999": 7.985352,
+    "max": 11.83,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.73828125,
+    "gw_hwm_mib": 7.73828125,
+    "extra": "",
+    "status": {
+      "200": 89335
+    },
+    "errors": {
+      "aborted due to deadline": 31
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "direct",
+    "conns": 32,
+    "rate": "none",
+    "requests": 92702,
+    "rps": 18531.06154208936,
+    "p50": 1.485,
+    "p95": 3.994,
+    "p99": 5.281,
+    "p999": 7.047446,
+    "max": 12.712,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.73828125,
+    "gw_hwm_mib": 7.73828125,
+    "extra": "",
+    "status": {
+      "200": 92670
+    },
+    "errors": {
+      "aborted due to deadline": 32
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "direct",
+    "conns": 32,
+    "rate": "none",
+    "requests": 91947,
+    "rps": 18380.542060198673,
+    "p50": 1.497,
+    "p95": 4.037,
+    "p99": 5.359,
+    "p999": 7.177447,
+    "max": 9.744,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.73828125,
+    "gw_hwm_mib": 7.73828125,
+    "extra": "",
+    "status": {
+      "200": 91915
+    },
+    "errors": {
+      "aborted due to deadline": 32
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "direct",
+    "conns": 64,
+    "rate": "none",
+    "requests": 89986,
+    "rps": 17982.935123031744,
+    "p50": 3.025,
+    "p95": 8.626,
+    "p99": 11.264,
+    "p999": 14.925497,
+    "max": 23.785,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.73828125,
+    "gw_hwm_mib": 7.73828125,
+    "extra": "",
+    "status": {
+      "200": 89922
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "direct",
+    "conns": 64,
+    "rate": "none",
+    "requests": 91860,
+    "rps": 18363.8300862508,
+    "p50": 2.968,
+    "p95": 8.385,
+    "p99": 10.707,
+    "p999": 14.400191,
+    "max": 17.993,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.73828125,
+    "gw_hwm_mib": 7.73828125,
+    "extra": "",
+    "status": {
+      "200": 91796
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "direct",
+    "conns": 64,
+    "rate": "none",
+    "requests": 92078,
+    "rps": 18408.10423468212,
+    "p50": 2.978,
+    "p95": 8.396,
+    "p99": 10.721,
+    "p999": 14.277091,
+    "max": 16.972,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.76171875,
+    "gw_hwm_mib": 7.76171875,
+    "extra": "",
+    "status": {
+      "200": 92014
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "direct",
+    "conns": 8,
+    "rate": "none",
+    "requests": 88997,
+    "rps": 17791.954205942056,
+    "p50": 0.398,
+    "p95": 0.883,
+    "p99": 1.284,
+    "p999": 2.138914,
+    "max": 7.022,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.73828125,
+    "gw_hwm_mib": 7.73828125,
+    "extra": "",
+    "status": {
+      "200": 88989
+    },
+    "errors": {
+      "aborted due to deadline": 8
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "direct",
+    "conns": 8,
+    "rate": "none",
+    "requests": 88238,
+    "rps": 17640.76201726382,
+    "p50": 0.402,
+    "p95": 0.891,
+    "p99": 1.29,
+    "p999": 2.404715,
+    "max": 8.582,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.73828125,
+    "gw_hwm_mib": 7.73828125,
+    "extra": "",
+    "status": {
+      "200": 88230
+    },
+    "errors": {
+      "aborted due to deadline": 8
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "direct",
+    "conns": 8,
+    "rate": "none",
+    "requests": 80613,
+    "rps": 16115.454745790266,
+    "p50": 0.431,
+    "p95": 1.038,
+    "p99": 1.594,
+    "p999": 3.767325,
+    "max": 13.033,
+    "cpu_us_req": null,
+    "gw_rss_mib": 7.73828125,
+    "gw_hwm_mib": 7.73828125,
+    "extra": "",
+    "status": {
+      "200": 80605
+    },
+    "errors": {
+      "aborted due to deadline": 8
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-anon",
+    "conns": 128,
+    "rate": "none",
+    "requests": 62876,
+    "rps": 12560.68858623357,
+    "p50": 9.043,
+    "p95": 23.706,
+    "p99": 29.143,
+    "p999": 36.427529,
+    "max": 55.085,
+    "cpu_us_req": 256.2185889687639,
+    "gw_rss_mib": 20.6015625,
+    "gw_hwm_mib": 22.51953125,
+    "extra": "",
+    "status": {
+      "200": 62748
+    },
+    "errors": {
+      "aborted due to deadline": 128
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-anon",
+    "conns": 128,
+    "rate": "none",
+    "requests": 63613,
+    "rps": 12708.938752507102,
+    "p50": 8.966,
+    "p95": 23.479,
+    "p99": 28.686,
+    "p999": 37.013329999999996,
+    "max": 47.525,
+    "cpu_us_req": 252.62131954160316,
+    "gw_rss_mib": 20.7890625,
+    "gw_hwm_mib": 23.140625,
+    "extra": "",
+    "status": {
+      "200": 63486
+    },
+    "errors": {
+      "aborted due to deadline": 127
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-anon",
+    "conns": 128,
+    "rate": "none",
+    "requests": 63903,
+    "rps": 12764.09428761647,
+    "p50": 8.936,
+    "p95": 23.379,
+    "p99": 28.465,
+    "p999": 36.457029,
+    "max": 47.144,
+    "cpu_us_req": 253.5092249190179,
+    "gw_rss_mib": 20.84375,
+    "gw_hwm_mib": 23.140625,
+    "extra": "",
+    "status": {
+      "200": 63775
+    },
+    "errors": {
+      "aborted due to deadline": 128
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-anon",
+    "conns": 1,
+    "rate": "none",
+    "requests": 11018,
+    "rps": 2203.018358652345,
+    "p50": 0.455,
+    "p95": 0.545,
+    "p99": 0.623,
+    "p999": 0.816905,
+    "max": 4.383,
+    "cpu_us_req": 186.9667816300599,
+    "gw_rss_mib": 10.0625,
+    "gw_hwm_mib": 16.22265625,
+    "extra": "",
+    "status": {
+      "200": 11017
+    },
+    "errors": {
+      "aborted due to deadline": 1
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-anon",
+    "conns": 1,
+    "rate": "none",
+    "requests": 10585,
+    "rps": 2116.047998469681,
+    "p50": 0.468,
+    "p95": 0.557,
+    "p99": 0.636,
+    "p999": 0.8877050000000001,
+    "max": 2.294,
+    "cpu_us_req": 190.8360888049126,
+    "gw_rss_mib": 10.1640625,
+    "gw_hwm_mib": 16.22265625,
+    "extra": "",
+    "status": {
+      "200": 10584
+    },
+    "errors": {
+      "aborted due to deadline": 1
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-anon",
+    "conns": 1,
+    "rate": "none",
+    "requests": 10494,
+    "rps": 2098.0086269498975,
+    "p50": 0.471,
+    "p95": 0.569,
+    "p99": 0.647,
+    "p999": 0.797905,
+    "max": 1.327,
+    "cpu_us_req": 193.44387268915568,
+    "gw_rss_mib": 10.09375,
+    "gw_hwm_mib": 16.22265625,
+    "extra": "",
+    "status": {
+      "200": 10493
+    },
+    "errors": {
+      "aborted due to deadline": 1
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-anon",
+    "conns": 256,
+    "rate": "none",
+    "requests": 64298,
+    "rps": 12832.114524335428,
+    "p50": 18.861,
+    "p95": 37.013,
+    "p99": 48.563,
+    "p999": 57.241659,
+    "max": 65.564,
+    "cpu_us_req": 257.3952533515817,
+    "gw_rss_mib": 29.57421875,
+    "gw_hwm_mib": 33.53125,
+    "extra": "",
+    "status": {
+      "200": 64042
+    },
+    "errors": {
+      "aborted due to deadline": 256
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-anon",
+    "conns": 256,
+    "rate": "none",
+    "requests": 63275,
+    "rps": 12630.383276898106,
+    "p50": 19.134,
+    "p95": 37.492,
+    "p99": 51.393,
+    "p999": 68.050927,
+    "max": 88.806,
+    "cpu_us_req": 262.6629790596602,
+    "gw_rss_mib": 29.7421875,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 63020
+    },
+    "errors": {
+      "aborted due to deadline": 255
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-anon",
+    "conns": 256,
+    "rate": "none",
+    "requests": 63253,
+    "rps": 12623.168486527311,
+    "p50": 19.138,
+    "p95": 37.365,
+    "p99": 48.723,
+    "p999": 61.544986,
+    "max": 78.628,
+    "cpu_us_req": 261.9638594216875,
+    "gw_rss_mib": 29.55078125,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 62997
+    },
+    "errors": {
+      "aborted due to deadline": 256
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-anon",
+    "conns": 32,
+    "rate": "none",
+    "requests": 64443,
+    "rps": 12880.471585199086,
+    "p50": 2.185,
+    "p95": 5.11,
+    "p99": 7.166,
+    "p999": 15.189693,
+    "max": 35.123,
+    "cpu_us_req": 248.43660288937514,
+    "gw_rss_mib": 12.8359375,
+    "gw_hwm_mib": 16.22265625,
+    "extra": "",
+    "status": {
+      "200": 64411
+    },
+    "errors": {
+      "aborted due to deadline": 32
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-anon",
+    "conns": 32,
+    "rate": "none",
+    "requests": 66572,
+    "rps": 13305.690111220025,
+    "p50": 2.144,
+    "p95": 4.942,
+    "p99": 6.4,
+    "p999": 9.268158,
+    "max": 13.289,
+    "cpu_us_req": 244.54725710508924,
+    "gw_rss_mib": 13.26953125,
+    "gw_hwm_mib": 16.22265625,
+    "extra": "",
+    "status": {
+      "200": 66540
+    },
+    "errors": {
+      "aborted due to deadline": 32
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-anon",
+    "conns": 32,
+    "rate": "none",
+    "requests": 66202,
+    "rps": 13233.2200226992,
+    "p50": 2.167,
+    "p95": 4.934,
+    "p99": 6.46,
+    "p999": 9.062457,
+    "max": 14.915,
+    "cpu_us_req": 243.64822815020693,
+    "gw_rss_mib": 13.07421875,
+    "gw_hwm_mib": 16.22265625,
+    "extra": "",
+    "status": {
+      "200": 66172
+    },
+    "errors": {
+      "aborted due to deadline": 30
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-anon",
+    "conns": 64,
+    "rate": "none",
+    "requests": 65704,
+    "rps": 13129.352606741779,
+    "p50": 4.344,
+    "p95": 10.782,
+    "p99": 13.591,
+    "p999": 18.821318,
+    "max": 26.979,
+    "cpu_us_req": 245.34274929989041,
+    "gw_rss_mib": 15.83984375,
+    "gw_hwm_mib": 16.46484375,
+    "extra": "",
+    "status": {
+      "200": 65641
+    },
+    "errors": {
+      "aborted due to deadline": 63
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-anon",
+    "conns": 64,
+    "rate": "none",
+    "requests": 64874,
+    "rps": 12963.911209094234,
+    "p50": 4.38,
+    "p95": 10.858,
+    "p99": 13.432,
+    "p999": 18.657318,
+    "max": 24.031,
+    "cpu_us_req": 249.86897678576935,
+    "gw_rss_mib": 15.8671875,
+    "gw_hwm_mib": 16.94921875,
+    "extra": "",
+    "status": {
+      "200": 64812
+    },
+    "errors": {
+      "aborted due to deadline": 62
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-anon",
+    "conns": 64,
+    "rate": "none",
+    "requests": 66436,
+    "rps": 13276.795920345096,
+    "p50": 4.302,
+    "p95": 10.618,
+    "p99": 12.933,
+    "p999": 16.422904,
+    "max": 22.246,
+    "cpu_us_req": 246.40255283280152,
+    "gw_rss_mib": 16.14453125,
+    "gw_hwm_mib": 16.94921875,
+    "extra": "",
+    "status": {
+      "200": 66372
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-anon",
+    "conns": 8,
+    "rate": "none",
+    "requests": 47921,
+    "rps": 9579.326006358257,
+    "p50": 0.752,
+    "p95": 1.4,
+    "p99": 2.009,
+    "p999": 4.726031000000001,
+    "max": 9.102,
+    "cpu_us_req": 256.6724400575948,
+    "gw_rss_mib": 10.74609375,
+    "gw_hwm_mib": 16.22265625,
+    "extra": "",
+    "status": {
+      "200": 47913
+    },
+    "errors": {
+      "aborted due to deadline": 8
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-anon",
+    "conns": 8,
+    "rate": "none",
+    "requests": 44764,
+    "rps": 8949.918113837459,
+    "p50": 0.779,
+    "p95": 1.532,
+    "p99": 2.535,
+    "p999": 6.884043,
+    "max": 28.522,
+    "cpu_us_req": 269.85970869448664,
+    "gw_rss_mib": 10.78515625,
+    "gw_hwm_mib": 16.22265625,
+    "extra": "",
+    "status": {
+      "200": 44757
+    },
+    "errors": {
+      "aborted due to deadline": 7
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-anon",
+    "conns": 8,
+    "rate": "none",
+    "requests": 45151,
+    "rps": 9027.740922816745,
+    "p50": 0.788,
+    "p95": 1.519,
+    "p99": 2.33,
+    "p999": 5.120732,
+    "max": 8.585,
+    "cpu_us_req": 270.8688622621869,
+    "gw_rss_mib": 10.75,
+    "gw_hwm_mib": 16.22265625,
+    "extra": "",
+    "status": {
+      "200": 45144
+    },
+    "errors": {
+      "aborted due to deadline": 7
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-jwt",
+    "conns": 128,
+    "rate": "none",
+    "requests": 46043,
+    "rps": 9194.293947091708,
+    "p50": 13.472,
+    "p95": 21.707,
+    "p99": 27.616,
+    "p999": 36.127825,
+    "max": 51.564,
+    "cpu_us_req": 431.5531133940013,
+    "gw_rss_mib": 19.37109375,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 45921
+    },
+    "errors": {
+      "aborted due to deadline": 122
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-jwt",
+    "conns": 128,
+    "rate": "none",
+    "requests": 49870,
+    "rps": 9964.22972400757,
+    "p50": 12.482,
+    "p95": 19.616,
+    "p99": 26.893,
+    "p999": 43.058575000000005,
+    "max": 56.144,
+    "cpu_us_req": 394.42550631642274,
+    "gw_rss_mib": 19.8203125,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 49742
+    },
+    "errors": {
+      "aborted due to deadline": 128
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-jwt",
+    "conns": 128,
+    "rate": "none",
+    "requests": 50658,
+    "rps": 10119.44127879526,
+    "p50": 12.392,
+    "p95": 18.825,
+    "p99": 22.995,
+    "p999": 28.999681,
+    "max": 35.385,
+    "cpu_us_req": 391.25113506257645,
+    "gw_rss_mib": 19.90625,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 50531
+    },
+    "errors": {
+      "aborted due to deadline": 127
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-jwt",
+    "conns": 1,
+    "rate": "none",
+    "requests": 8810,
+    "rps": 1761.3576878056172,
+    "p50": 0.552,
+    "p95": 0.656,
+    "p99": 0.786,
+    "p999": 1.2162080000000002,
+    "max": 2.499,
+    "cpu_us_req": 270.14755959137347,
+    "gw_rss_mib": 19.60546875,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 8809
+    },
+    "errors": {
+      "aborted due to deadline": 1
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-jwt",
+    "conns": 1,
+    "rate": "none",
+    "requests": 8571,
+    "rps": 1713.9269491559492,
+    "p50": 0.566,
+    "p95": 0.682,
+    "p99": 0.874,
+    "p999": 1.236008,
+    "max": 2.648,
+    "cpu_us_req": 278.8472756971182,
+    "gw_rss_mib": 16.8203125,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 8570
+    },
+    "errors": {
+      "aborted due to deadline": 1
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-jwt",
+    "conns": 1,
+    "rate": "none",
+    "requests": 8751,
+    "rps": 1749.861504340794,
+    "p50": 0.559,
+    "p95": 0.654,
+    "p99": 0.764,
+    "p999": 1.0743070000000001,
+    "max": 2.599,
+    "cpu_us_req": 270.82619129242374,
+    "gw_rss_mib": 11.62109375,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 8750
+    },
+    "errors": {
+      "aborted due to deadline": 1
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-jwt",
+    "conns": 256,
+    "rate": "none",
+    "requests": 50172,
+    "rps": 10014.916540705384,
+    "p50": 25.014,
+    "p95": 39.468,
+    "p99": 46.313,
+    "p999": 64.52402000000001,
+    "max": 84.367,
+    "cpu_us_req": 395.0410587578729,
+    "gw_rss_mib": 26.3046875,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 49917
+    },
+    "errors": {
+      "aborted due to deadline": 255
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-jwt",
+    "conns": 256,
+    "rate": "none",
+    "requests": 47369,
+    "rps": 9453.76586865638,
+    "p50": 26.391,
+    "p95": 42.166,
+    "p99": 51.407,
+    "p999": 69.71641000000001,
+    "max": 90.552,
+    "cpu_us_req": 418.83932529713525,
+    "gw_rss_mib": 27.83984375,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 47113
+    },
+    "errors": {
+      "aborted due to deadline": 256
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-jwt",
+    "conns": 256,
+    "rate": "none",
+    "requests": 44902,
+    "rps": 8959.19554263074,
+    "p50": 27.811,
+    "p95": 44.32,
+    "p99": 53.982,
+    "p999": 70.886917,
+    "max": 96.416,
+    "cpu_us_req": 443.63280032069844,
+    "gw_rss_mib": 26.84375,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 44650
+    },
+    "errors": {
+      "aborted due to deadline": 252
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-jwt",
+    "conns": 32,
+    "rate": "none",
+    "requests": 49766,
+    "rps": 9946.645592239132,
+    "p50": 3.058,
+    "p95": 5.301,
+    "p99": 7.385,
+    "p999": 10.446765000000001,
+    "max": 14.893,
+    "cpu_us_req": 390.22625889161276,
+    "gw_rss_mib": 13.34765625,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 49734
+    },
+    "errors": {
+      "aborted due to deadline": 32
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-jwt",
+    "conns": 32,
+    "rate": "none",
+    "requests": 50847,
+    "rps": 10162.687429098445,
+    "p50": 3.009,
+    "p95": 5.161,
+    "p99": 7.179,
+    "p999": 10.391264000000001,
+    "max": 17.374,
+    "cpu_us_req": 380.94676185419,
+    "gw_rss_mib": 13.44921875,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 50815
+    },
+    "errors": {
+      "aborted due to deadline": 32
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-jwt",
+    "conns": 32,
+    "rate": "none",
+    "requests": 51380,
+    "rps": 10269.293171868201,
+    "p50": 2.99,
+    "p95": 4.996,
+    "p99": 7.026,
+    "p999": 10.070062,
+    "max": 14.86,
+    "cpu_us_req": 381.2767613857532,
+    "gw_rss_mib": 13.4609375,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 51348
+    },
+    "errors": {
+      "aborted due to deadline": 32
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-jwt",
+    "conns": 64,
+    "rate": "none",
+    "requests": 47925,
+    "rps": 9576.744637349571,
+    "p50": 6.386,
+    "p95": 10.598,
+    "p99": 14.939,
+    "p999": 23.294739,
+    "max": 39.722,
+    "cpu_us_req": 407.3030777256129,
+    "gw_rss_mib": 15.74609375,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 47861
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-jwt",
+    "conns": 64,
+    "rate": "none",
+    "requests": 50829,
+    "rps": 10159.199610681579,
+    "p50": 6.128,
+    "p95": 9.619,
+    "p99": 12.1,
+    "p999": 18.775416,
+    "max": 32.187,
+    "cpu_us_req": 389.73814161207184,
+    "gw_rss_mib": 15.67578125,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 50765
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-jwt",
+    "conns": 64,
+    "rate": "none",
+    "requests": 24101,
+    "rps": 4815.868475937945,
+    "p50": 7.656,
+    "p95": 40.216,
+    "p99": 62.022,
+    "p999": 84.91342300000001,
+    "max": 114.28,
+    "cpu_us_req": 740.6331687481847,
+    "gw_rss_mib": 15.77734375,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 24037
+    },
+    "errors": {
+      "aborted due to deadline": 64
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-jwt",
+    "conns": 8,
+    "rate": "none",
+    "requests": 39251,
+    "rps": 7845.594441492101,
+    "p50": 0.928,
+    "p95": 1.621,
+    "p99": 2.352,
+    "p999": 4.900131,
+    "max": 9.629,
+    "cpu_us_req": 408.6520088660161,
+    "gw_rss_mib": 11.92578125,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 39245
+    },
+    "errors": {
+      "aborted due to deadline": 6
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-jwt",
+    "conns": 8,
+    "rate": "none",
+    "requests": 39619,
+    "rps": 7920.663391950665,
+    "p50": 0.914,
+    "p95": 1.602,
+    "p99": 2.439,
+    "p999": 5.458434,
+    "max": 13.591,
+    "cpu_us_req": 396.02211060349833,
+    "gw_rss_mib": 11.86328125,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 39611
+    },
+    "errors": {
+      "aborted due to deadline": 8
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-jwt",
+    "conns": 8,
+    "rate": "none",
+    "requests": 40424,
+    "rps": 8080.700637940411,
+    "p50": 0.905,
+    "p95": 1.549,
+    "p99": 2.226,
+    "p999": 4.669729,
+    "max": 8.312,
+    "cpu_us_req": 395.06233920443304,
+    "gw_rss_mib": 11.8359375,
+    "gw_hwm_mib": 34.12890625,
+    "extra": "",
+    "status": {
+      "200": 40418
+    },
+    "errors": {
+      "aborted due to deadline": 6
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-self",
+    "conns": 128,
+    "rate": "none",
+    "requests": 270500,
+    "rps": 53994.565007290694,
+    "p50": 2.282,
+    "p95": 3.99,
+    "p99": 5.13,
+    "p999": 8.411353,
+    "max": 11.734,
+    "cpu_us_req": 73.3826247689464,
+    "gw_rss_mib": 11.7578125,
+    "gw_hwm_mib": 14.6484375,
+    "extra": "",
+    "status": {
+      "200": 270373
+    },
+    "errors": {
+      "aborted due to deadline": 127
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-self",
+    "conns": 128,
+    "rate": "none",
+    "requests": 267912,
+    "rps": 53502.23407154316,
+    "p50": 2.305,
+    "p95": 4.004,
+    "p99": 5.03,
+    "p999": 7.997550000000001,
+    "max": 12.197,
+    "cpu_us_req": 74.05416703992356,
+    "gw_rss_mib": 12.1328125,
+    "gw_hwm_mib": 14.6484375,
+    "extra": "",
+    "status": {
+      "200": 267784
+    },
+    "errors": {
+      "aborted due to deadline": 128
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-self",
+    "conns": 128,
+    "rate": "none",
+    "requests": 265213,
+    "rps": 52960.32598529293,
+    "p50": 2.34,
+    "p95": 4.026,
+    "p99": 5.121,
+    "p999": 7.785649,
+    "max": 13.092,
+    "cpu_us_req": 74.65697382858306,
+    "gw_rss_mib": 12.15625,
+    "gw_hwm_mib": 14.6484375,
+    "extra": "",
+    "status": {
+      "200": 265086
+    },
+    "errors": {
+      "aborted due to deadline": 127
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-self",
+    "conns": 1,
+    "rate": "none",
+    "requests": 39182,
+    "rps": 7833.91888664695,
+    "p50": 0.118,
+    "p95": 0.168,
+    "p99": 0.203,
+    "p999": 0.261602,
+    "max": 0.537,
+    "cpu_us_req": 70.6957276300342,
+    "gw_rss_mib": 8.6328125,
+    "gw_hwm_mib": 8.6328125,
+    "extra": "",
+    "status": {
+      "200": 39181
+    },
+    "errors": {
+      "aborted due to deadline": 1
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-self",
+    "conns": 1,
+    "rate": "none",
+    "requests": 39109,
+    "rps": 7818.579761553609,
+    "p50": 0.118,
+    "p95": 0.168,
+    "p99": 0.202,
+    "p999": 0.27270099999999997,
+    "max": 0.627,
+    "cpu_us_req": 70.31629548185839,
+    "gw_rss_mib": 8.60546875,
+    "gw_hwm_mib": 8.60546875,
+    "extra": "",
+    "status": {
+      "200": 39108
+    },
+    "errors": {
+      "aborted due to deadline": 1
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-self",
+    "conns": 1,
+    "rate": "none",
+    "requests": 39847,
+    "rps": 7965.5046356404355,
+    "p50": 0.116,
+    "p95": 0.164,
+    "p99": 0.195,
+    "p999": 0.260701,
+    "max": 0.583,
+    "cpu_us_req": 70.01781815444073,
+    "gw_rss_mib": 8.6328125,
+    "gw_hwm_mib": 8.6328125,
+    "extra": "",
+    "status": {
+      "200": 39846
+    },
+    "errors": {
+      "aborted due to deadline": 1
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-self",
+    "conns": 256,
+    "rate": "none",
+    "requests": 260709,
+    "rps": 52034.493769685934,
+    "p50": 4.677,
+    "p95": 8.743,
+    "p99": 11.016,
+    "p999": 15.521696,
+    "max": 34.672,
+    "cpu_us_req": 76.21524381590203,
+    "gw_rss_mib": 11.0,
+    "gw_hwm_mib": 16.22265625,
+    "extra": "",
+    "status": {
+      "200": 260467
+    },
+    "errors": {
+      "aborted due to deadline": 242
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-self",
+    "conns": 256,
+    "rate": "none",
+    "requests": 251251,
+    "rps": 50162.42018899472,
+    "p50": 4.807,
+    "p95": 9.236,
+    "p99": 11.958,
+    "p999": 32.040301,
+    "max": 76.745,
+    "cpu_us_req": 79.1638640244218,
+    "gw_rss_mib": 10.76953125,
+    "gw_hwm_mib": 16.22265625,
+    "extra": "",
+    "status": {
+      "200": 250997
+    },
+    "errors": {
+      "aborted due to deadline": 254
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-self",
+    "conns": 256,
+    "rate": "none",
+    "requests": 256070,
+    "rps": 51117.618374636615,
+    "p50": 4.792,
+    "p95": 8.881,
+    "p99": 11.079,
+    "p999": 14.46359,
+    "max": 40.459,
+    "cpu_us_req": 77.8302807825985,
+    "gw_rss_mib": 10.94140625,
+    "gw_hwm_mib": 16.22265625,
+    "extra": "",
+    "status": {
+      "200": 255817
+    },
+    "errors": {
+      "aborted due to deadline": 253
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-self",
+    "conns": 32,
+    "rate": "none",
+    "requests": 236411,
+    "rps": 47258.39899731763,
+    "p50": 0.591,
+    "p95": 1.289,
+    "p99": 3.119,
+    "p999": 6.167439,
+    "max": 16.398,
+    "cpu_us_req": 81.93358177072979,
+    "gw_rss_mib": 10.44140625,
+    "gw_hwm_mib": 13.0546875,
+    "extra": "",
+    "status": {
+      "200": 236383
+    },
+    "errors": {
+      "aborted due to deadline": 28
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-self",
+    "conns": 32,
+    "rate": "none",
+    "requests": 267862,
+    "rps": 53535.93190137685,
+    "p50": 0.476,
+    "p95": 1.108,
+    "p99": 4.033,
+    "p999": 7.51834,
+    "max": 16.355,
+    "cpu_us_req": 72.57468397906386,
+    "gw_rss_mib": 10.921875,
+    "gw_hwm_mib": 13.0546875,
+    "extra": "",
+    "status": {
+      "200": 267831
+    },
+    "errors": {
+      "aborted due to deadline": 31
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-self",
+    "conns": 32,
+    "rate": "none",
+    "requests": 268442,
+    "rps": 53652.431946147626,
+    "p50": 0.457,
+    "p95": 1.14,
+    "p99": 4.145,
+    "p999": 7.92205,
+    "max": 16.403,
+    "cpu_us_req": 72.26886999798839,
+    "gw_rss_mib": 11.1484375,
+    "gw_hwm_mib": 13.12890625,
+    "extra": "",
+    "status": {
+      "200": 268411
+    },
+    "errors": {
+      "aborted due to deadline": 31
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-self",
+    "conns": 64,
+    "rate": "none",
+    "requests": 270697,
+    "rps": 54091.08199427767,
+    "p50": 1.091,
+    "p95": 2.086,
+    "p99": 4.46,
+    "p999": 8.374352,
+    "max": 13.162,
+    "cpu_us_req": 72.84897874745563,
+    "gw_rss_mib": 13.9140625,
+    "gw_hwm_mib": 14.29296875,
+    "extra": "",
+    "status": {
+      "200": 270634
+    },
+    "errors": {
+      "aborted due to deadline": 63
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-self",
+    "conns": 64,
+    "rate": "none",
+    "requests": 265759,
+    "rps": 53052.591844240604,
+    "p50": 1.104,
+    "p95": 2.152,
+    "p99": 4.565,
+    "p999": 8.617954000000001,
+    "max": 13.416,
+    "cpu_us_req": 74.1649389108177,
+    "gw_rss_mib": 14.06640625,
+    "gw_hwm_mib": 14.29296875,
+    "extra": "",
+    "status": {
+      "200": 265702
+    },
+    "errors": {
+      "aborted due to deadline": 57
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-self",
+    "conns": 64,
+    "rate": "none",
+    "requests": 274075,
+    "rps": 54763.329188868425,
+    "p50": 1.077,
+    "p95": 2.056,
+    "p99": 4.441,
+    "p999": 8.591353,
+    "max": 16.61,
+    "cpu_us_req": 72.06056736294809,
+    "gw_rss_mib": 9.25,
+    "gw_hwm_mib": 14.29296875,
+    "extra": "",
+    "status": {
+      "200": 274012
+    },
+    "errors": {
+      "aborted due to deadline": 63
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-self",
+    "conns": 8,
+    "rate": "none",
+    "requests": 164979,
+    "rps": 32974.06865768001,
+    "p50": 0.217,
+    "p95": 0.418,
+    "p99": 0.561,
+    "p999": 0.981406,
+    "max": 14.458,
+    "cpu_us_req": 92.1935519066063,
+    "gw_rss_mib": 11.19140625,
+    "gw_hwm_mib": 11.19140625,
+    "extra": "",
+    "status": {
+      "200": 164971
+    },
+    "errors": {
+      "aborted due to deadline": 8
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-self",
+    "conns": 8,
+    "rate": "none",
+    "requests": 167888,
+    "rps": 33554.6175163556,
+    "p50": 0.216,
+    "p95": 0.406,
+    "p99": 0.52,
+    "p999": 0.888905,
+    "max": 6.28,
+    "cpu_us_req": 91.72781854569713,
+    "gw_rss_mib": 11.3125,
+    "gw_hwm_mib": 11.3125,
+    "extra": "",
+    "status": {
+      "200": 167881
+    },
+    "errors": {
+      "aborted due to deadline": 7
+    }
+  },
+  {
+    "phase": "sweep",
+    "scenario": "gateway-self",
+    "conns": 8,
+    "rate": "none",
+    "requests": 166039,
+    "rps": 33186.748994652415,
+    "p50": 0.217,
+    "p95": 0.41,
+    "p99": 0.531,
+    "p999": 0.875706,
+    "max": 6.557,
+    "cpu_us_req": 91.78566481368836,
+    "gw_rss_mib": 11.3984375,
+    "gw_hwm_mib": 11.3984375,
+    "extra": "",
+    "status": {
+      "200": 166031
+    },
+    "errors": {
+      "aborted due to deadline": 8
+    }
+  }
+]

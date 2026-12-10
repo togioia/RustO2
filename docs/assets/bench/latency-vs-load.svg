@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430" role="img" aria-label="Added latency at a fixed arrival rate">
+<rect x="0" y="0" width="920" height="430" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="78" y="27" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#24292f">Added latency at a fixed arrival rate</text>
+<text x="78" y="45" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#57606a">Open loop with latency correction. p50 solid, p99 dashed. 10k req/s exceeds capacity and queues.</text>
+<line x1="78.0" y1="368.0" x2="800.0" y2="368.0" stroke="#d8dee4" stroke-width="1"/>
+<text x="68.0" y="372.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#57606a" text-anchor="end">0.1</text>
+<line x1="78.0" y1="287.5" x2="800.0" y2="287.5" stroke="#d8dee4" stroke-width="1"/>
+<text x="68.0" y="291.5" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#57606a" text-anchor="end">1.0</text>
+<line x1="78.0" y1="207.0" x2="800.0" y2="207.0" stroke="#d8dee4" stroke-width="1"/>
+<text x="68.0" y="211.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#57606a" text-anchor="end">10</text>
+<line x1="78.0" y1="126.5" x2="800.0" y2="126.5" stroke="#d8dee4" stroke-width="1"/>
+<text x="68.0" y="130.5" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#57606a" text-anchor="end">100</text>
+<line x1="78.0" y1="46.0" x2="800.0" y2="46.0" stroke="#d8dee4" stroke-width="1"/>
+<text x="68.0" y="50.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#57606a" text-anchor="end">1000</text>
+<text x="78.0" y="388.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#24292f" text-anchor="middle">2k</text>
+<text x="439.0" y="388.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#24292f" text-anchor="middle">5k</text>
+<text x="800.0" y="388.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#24292f" text-anchor="middle">10k</text>
+<polyline points="78.0,307.5 439.0,310.4 800.0,301.1" fill="none" stroke="#8b949e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="78.0" cy="307.5" r="3.0" fill="#8b949e"/>
+<circle cx="439.0" cy="310.4" r="3.0" fill="#8b949e"/>
+<circle cx="800.0" cy="301.1" r="3.0" fill="#8b949e"/>
+<polyline points="78.0,292.2 439.0,284.2 800.0,247.3" fill="none" stroke="#8b949e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<circle cx="78.0" cy="292.2" r="3.0" fill="#8b949e"/>
+<circle cx="439.0" cy="284.2" r="3.0" fill="#8b949e"/>
+<circle cx="800.0" cy="247.3" r="3.0" fill="#8b949e"/>
+<polyline points="78.0,292.7 439.0,289.7 800.0,82.4" fill="none" stroke="#1a7f37" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="78.0" cy="292.7" r="3.0" fill="#1a7f37"/>
+<circle cx="439.0" cy="289.7" r="3.0" fill="#1a7f37"/>
+<circle cx="800.0" cy="82.4" r="3.0" fill="#1a7f37"/>
+<polyline points="78.0,273.3 439.0,256.4 800.0,69.9" fill="none" stroke="#1a7f37" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<circle cx="78.0" cy="273.3" r="3.0" fill="#1a7f37"/>
+<circle cx="439.0" cy="256.4" r="3.0" fill="#1a7f37"/>
+<circle cx="800.0" cy="69.9" r="3.0" fill="#1a7f37"/>
+<line x1="816.0" y1="50.0" x2="838.0" y2="50.0" stroke="#8b949e" stroke-width="3"/>
+<text x="844.0" y="54.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#24292f" text-anchor="start">direct</text>
+<line x1="816.0" y1="68.0" x2="838.0" y2="68.0" stroke="#1a7f37" stroke-width="3"/>
+<text x="844.0" y="72.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#24292f" text-anchor="start">+JWT</text>
+<text x="460.0" y="416.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#57606f" text-anchor="middle">Target arrival rate (req/s)</text>
+</svg>

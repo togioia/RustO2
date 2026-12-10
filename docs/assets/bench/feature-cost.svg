@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430" role="img" aria-label="What each policy costs at 5 000 req/s">
+<rect x="0" y="0" width="920" height="430" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="78" y="27" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#24292f">What each policy costs at 5 000 req/s</text>
+<text x="78" y="45" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#57606a">Open loop, latency correction on, 128 connections, median of 3 runs.</text>
+<line x1="78.0" y1="368.0" x2="800.0" y2="368.0" stroke="#d8dee4" stroke-width="1"/>
+<text x="68.0" y="372.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#57606a" text-anchor="end">0</text>
+<line x1="78.0" y1="287.5" x2="800.0" y2="287.5" stroke="#d8dee4" stroke-width="1"/>
+<text x="68.0" y="291.5" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#57606a" text-anchor="end">2</text>
+<line x1="78.0" y1="207.0" x2="800.0" y2="207.0" stroke="#d8dee4" stroke-width="1"/>
+<text x="68.0" y="211.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#57606a" text-anchor="end">4</text>
+<line x1="78.0" y1="126.5" x2="800.0" y2="126.5" stroke="#d8dee4" stroke-width="1"/>
+<text x="68.0" y="130.5" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#57606a" text-anchor="end">6</text>
+<line x1="78.0" y1="46.0" x2="800.0" y2="46.0" stroke="#d8dee4" stroke-width="1"/>
+<text x="68.0" y="50.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#57606a" text-anchor="end">8</text>
+<rect x="135.2" y="347.1" width="32.0" height="20.9" rx="2" fill="#0969da" opacity="1.0"/>
+<text x="151.2" y="341.1" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#24292f" text-anchor="middle">0.52</text>
+<rect x="169.2" y="323.8" width="32.0" height="44.2" rx="2" fill="#cf222e" opacity="1.0"/>
+<text x="185.2" y="317.8" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#24292f" text-anchor="middle">1.10</text>
+<text x="168.2" y="386.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#24292f" text-anchor="middle">direct</text>
+<rect x="315.8" y="330.2" width="32.0" height="37.8" rx="2" fill="#0969da" opacity="1.0"/>
+<text x="331.8" y="324.2" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#24292f" text-anchor="middle">0.94</text>
+<rect x="349.8" y="270.2" width="32.0" height="97.8" rx="2" fill="#cf222e" opacity="1.0"/>
+<text x="365.8" y="264.2" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#24292f" text-anchor="middle">2.43</text>
+<text x="348.8" y="386.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#24292f" text-anchor="middle">+ JWT</text>
+<rect x="496.2" y="327.1" width="32.0" height="40.9" rx="2" fill="#0969da" opacity="1.0"/>
+<text x="512.2" y="321.1" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#24292f" text-anchor="middle">1.01</text>
+<rect x="530.2" y="159.9" width="32.0" height="208.1" rx="2" fill="#cf222e" opacity="1.0"/>
+<text x="546.2" y="153.9" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#24292f" text-anchor="middle">5.17</text>
+<text x="529.2" y="386.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#24292f" text-anchor="middle">+ memory quota</text>
+<rect x="676.8" y="277.3" width="32.0" height="90.7" rx="2" fill="#0969da" opacity="1.0"/>
+<text x="692.8" y="271.3" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#24292f" text-anchor="middle">2.25</text>
+<rect x="710.8" y="84.3" width="32.0" height="283.7" rx="2" fill="#cf222e" opacity="1.0"/>
+<text x="726.8" y="78.3" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#24292f" text-anchor="middle">7.05</text>
+<text x="709.8" y="386.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#24292f" text-anchor="middle">+ Redis quota</text>
+<line x1="816.0" y1="50.0" x2="838.0" y2="50.0" stroke="#0969da" stroke-width="3"/>
+<text x="844.0" y="54.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#24292f" text-anchor="start">p50</text>
+<line x1="816.0" y1="68.0" x2="838.0" y2="68.0" stroke="#cf222e" stroke-width="3"/>
+<text x="844.0" y="72.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#24292f" text-anchor="start">p99</text>
+</svg>

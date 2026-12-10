@@ -1,0 +1,6 @@
+image=wso2/wso2am:4.5.0
+image_bytes=1237547507
+login_http_code=404
+boot_ms_to_login_page=79368
+mem_at_30s=1.414GiB / 15.54GiB
+mem_at_90s=1.418GiB / 15.54GiB

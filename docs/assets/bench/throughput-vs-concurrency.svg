@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430" role="img" aria-label="Throughput vs concurrency">
+<rect x="0" y="0" width="920" height="430" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="78" y="27" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#24292f">Throughput vs concurrency</text>
+<text x="78" y="45" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="11.5" fill="#57606a">Closed loop, HTTP/1.1 keep-alive, 5 s per run, median of 3. Gateway on 4 vCPU, backend on 2.</text>
+<line x1="78.0" y1="368.0" x2="800.0" y2="368.0" stroke="#d8dee4" stroke-width="1"/>
+<text x="68.0" y="372.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#57606a" text-anchor="end">0k</text>
+<line x1="78.0" y1="314.3" x2="800.0" y2="314.3" stroke="#d8dee4" stroke-width="1"/>
+<text x="68.0" y="318.3" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#57606a" text-anchor="end">10k</text>
+<line x1="78.0" y1="260.7" x2="800.0" y2="260.7" stroke="#d8dee4" stroke-width="1"/>
+<text x="68.0" y="264.7" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#57606a" text-anchor="end">20k</text>
+<line x1="78.0" y1="207.0" x2="800.0" y2="207.0" stroke="#d8dee4" stroke-width="1"/>
+<text x="68.0" y="211.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#57606a" text-anchor="end">30k</text>
+<line x1="78.0" y1="153.3" x2="800.0" y2="153.3" stroke="#d8dee4" stroke-width="1"/>
+<text x="68.0" y="157.3" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#57606a" text-anchor="end">40k</text>
+<line x1="78.0" y1="99.7" x2="800.0" y2="99.7" stroke="#d8dee4" stroke-width="1"/>
+<text x="68.0" y="103.7" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#57606a" text-anchor="end">50k</text>
+<line x1="78.0" y1="46.0" x2="800.0" y2="46.0" stroke="#d8dee4" stroke-width="1"/>
+<text x="68.0" y="50.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#57606a" text-anchor="end">60k</text>
+<text x="78.0" y="388.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#24292f" text-anchor="middle">1</text>
+<text x="222.4" y="388.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#24292f" text-anchor="middle">8</text>
+<text x="366.8" y="388.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#24292f" text-anchor="middle">32</text>
+<text x="511.2" y="388.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#24292f" text-anchor="middle">64</text>
+<text x="655.6" y="388.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#24292f" text-anchor="middle">128</text>
+<text x="800.0" y="388.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#24292f" text-anchor="middle">256</text>
+<polyline points="78.0,343.1 222.4,273.3 366.8,269.4 511.2,269.4 655.6,273.3 800.0,276.5" fill="none" stroke="#8b949e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="78.0" cy="343.1" r="3.4" fill="#8b949e"/>
+<circle cx="222.4" cy="273.3" r="3.4" fill="#8b949e"/>
+<circle cx="366.8" cy="269.4" r="3.4" fill="#8b949e"/>
+<circle cx="511.2" cy="269.4" r="3.4" fill="#8b949e"/>
+<circle cx="655.6" cy="273.3" r="3.4" fill="#8b949e"/>
+<circle cx="800.0" cy="276.5" r="3.4" fill="#8b949e"/>
+<polyline points="78.0,326.0 222.4,189.9 366.8,80.7 511.2,77.7 655.6,80.9 800.0,93.7" fill="none" stroke="#8250df" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="78.0" cy="326.0" r="3.4" fill="#8250df"/>
+<circle cx="222.4" cy="189.9" r="3.4" fill="#8250df"/>
+<circle cx="366.8" cy="80.7" r="3.4" fill="#8250df"/>
+<circle cx="511.2" cy="77.7" r="3.4" fill="#8250df"/>
+<circle cx="655.6" cy="80.9" r="3.4" fill="#8250df"/>
+<circle cx="800.0" cy="93.7" r="3.4" fill="#8250df"/>
+<polyline points="78.0,356.6 222.4,319.6 366.8,297.0 511.2,297.5 655.6,299.8 800.0,300.2" fill="none" stroke="#0969da" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="78.0" cy="356.6" r="3.4" fill="#0969da"/>
+<circle cx="222.4" cy="319.6" r="3.4" fill="#0969da"/>
+<circle cx="366.8" cy="297.0" r="3.4" fill="#0969da"/>
+<circle cx="511.2" cy="297.5" r="3.4" fill="#0969da"/>
+<circle cx="655.6" cy="299.8" r="3.4" fill="#0969da"/>
+<circle cx="800.0" cy="300.2" r="3.4" fill="#0969da"/>
+<polyline points="78.0,358.6 222.4,325.5 366.8,313.5 511.2,316.6 655.6,314.5 800.0,317.3" fill="none" stroke="#1a7f37" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="78.0" cy="358.6" r="3.4" fill="#1a7f37"/>
+<circle cx="222.4" cy="325.5" r="3.4" fill="#1a7f37"/>
+<circle cx="366.8" cy="313.5" r="3.4" fill="#1a7f37"/>
+<circle cx="511.2" cy="316.6" r="3.4" fill="#1a7f37"/>
+<circle cx="655.6" cy="314.5" r="3.4" fill="#1a7f37"/>
+<circle cx="800.0" cy="317.3" r="3.4" fill="#1a7f37"/>
+<line x1="816.0" y1="50.0" x2="838.0" y2="50.0" stroke="#8b949e" stroke-width="3"/>
+<text x="844.0" y="54.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#24292f" text-anchor="start">direct</text>
+<line x1="816.0" y1="68.0" x2="838.0" y2="68.0" stroke="#8250df" stroke-width="3"/>
+<text x="844.0" y="72.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#24292f" text-anchor="start">gateway-self</text>
+<line x1="816.0" y1="86.0" x2="838.0" y2="86.0" stroke="#0969da" stroke-width="3"/>
+<text x="844.0" y="90.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#24292f" text-anchor="start">gateway-anon</text>
+<line x1="816.0" y1="104.0" x2="838.0" y2="104.0" stroke="#1a7f37" stroke-width="3"/>
+<text x="844.0" y="108.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#24292f" text-anchor="start">gateway-jwt</text>
+<text x="460.0" y="416.0" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="middle">Concurrent connections</text>
+</svg>

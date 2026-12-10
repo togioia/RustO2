@@ -106,6 +106,35 @@ Gli artefatti demo sono in `examples/wso2/`; `examples/wso2/build-car.sh`
 produce un `.car` equivalente. I mediator non supportati falliscono
 all'avvio con nome e posizione XML, invece di essere ignorati.
 
+## Prestazioni
+
+Misure native su WSL2 (8 vCPU condivisi), binari statici musl, backend
+`go-httpbin`, load generator `oha`, 3 ripetizioni con mediana e processi
+fissati a core separati:
+
+| Metrica | Valore |
+|---|---:|
+| Avvio fino a `/readyz` (con artefatti WSO2) | **7 ms** |
+| RSS a riposo gateway / identity | **7,9 MiB / 4,3 MiB** |
+| Immagine gateway / identity | **10,7 MB / 6,3 MB** |
+| Proxy + JWT Ed25519, 64 connessioni | **9 577 req/s**, p50 6,4 ms |
+| Latenza aggiunta a 5 000 req/s fissi | **+0,42 ms p50**, +1,33 ms p99 |
+| Body da 8 MiB invece di 1 KiB | +0,04 ms p50, **RSS invariato** |
+
+Il gateway regge ~10 000 req/s con JWT su 4 vCPU (~2 400 req/s per vCPU) e il
+suo endpoint interno arriva a 54 000 req/s: il collo di bottiglia è il doppio
+salto TCP del proxy, non il middleware. Il backend da solo si ferma a
+~18 400 req/s su 2 vCPU. Riferimento di footprint: WSO2 APIM 4.5.0 impiega 79 s
+ad avviarsi, occupa 1,42 GiB di RSS e pesa 1,24 GB (prodotto diverso, non un
+confronto funzionale).
+
+Un soak di 300 s mostra anche un trade-off importante: con
+`MIMALLOC_PURGE_DELAY=0` (default compose) il p99 sale a 537 ms, con
+`MIMALLOC_PURGE_DELAY=10000` scende a 11 ms e il RSS resta sotto 24 MiB.
+
+Metodologia, tabelle complete, grafici, A/B dell'allocatore e caveat:
+[`docs/BENCHMARKS.md`](docs/BENCHMARKS.md). Harness riproducibile in `bench/`.
+
 ## Test
 
 ```bash
